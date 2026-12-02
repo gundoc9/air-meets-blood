@@ -1,6 +1,6 @@
 /* Air meets blood: keeps the app on the phone so it opens with no signal. The page is served from the cache at once
    and refreshed from the site in the background, so a new version arrives on the next opening. */
-var CACHE = 'air-meets-blood-783069b616';
+var CACHE = 'air-meets-blood-879ba5c17c';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
