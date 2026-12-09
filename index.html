@@ -351,7 +351,20 @@ html.qc *{animation:none!important;transition:none!important}
 #app.nomon #mon{display:none}
 #app[data-x="lab"].tall .slh label,#app[data-x="lab"].wide .slh label{font-size:15px}
 #app[data-x="lab"].tall .slh output,#app[data-x="lab"].wide .slh output{font-size:17px}
-</style></head>
+</style>
+<style>
+/* The way back to the author's site, ganeshsivasankara.com: top left of the opening screen, in this app's own
+   link colour and type. It opens in the same tab, because it goes back to the site a visitor came from. */
+.gsback{display:block}
+.gsback a{display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:0 0 0 -1px;padding:0;border:0;background:none;font-family:"Bric","Helvetica Neue",Arial,sans-serif;font-size:15px;font-weight:600;font-style:normal;line-height:1;letter-spacing:0;text-transform:none;color:var(--ink);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.gsback a span{font-size:24px;font-weight:400;line-height:1;position:relative;top:-1px}
+.gsback a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+@media print{.gsback{display:none!important}}
+#pic>.gsback{position:absolute;z-index:2;left:17px;top:0}
+.tall #pic>.gsback,.wide #pic>.gsback{left:19px;top:4px}
+.gsback[hidden]{display:none}
+</style>
+</head>
 <body>
 <div id="app">
  <div id="paper">
@@ -361,7 +374,7 @@ html.qc *{animation:none!important;transition:none!important}
    <button id="info" aria-label="About this scene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6" stroke-linecap="round"/><circle cx="12" cy="7.3" r="1.3" fill="currentColor" stroke="none"/></svg></button>
    <div id="prog" role="progressbar"></div>
   </header>
-  <div id="pic"><canvas id="cv" role="img" aria-label="The working model for this step"></canvas></div>
+  <div id="pic"><div class="gsback" id="gsback"><a href="https://ganeshsivasankara.com/work.html" aria-label="Back to ganeshsivasankara.com"><span aria-hidden="true">‹</span>ganeshsivasankara.com</a></div><canvas id="cv" role="img" aria-label="The working model for this step"></canvas></div>
   <div id="txt" aria-live="polite"></div>
  </div>
  <div id="band">
@@ -4040,4 +4053,5 @@ html.qc *{animation:none!important;transition:none!important}
 })();
 </script>
 <script>if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('400 16px Bric'), document.fonts.load('700 16px Bric')]).then(SCENES_BOOT, SCENES_BOOT); else SCENES_BOOT();</script>
+<script>(function(){var n=document.getElementById('num'),g=document.getElementById('gsback');if(!n||!g)return;var f=function(){g.hidden=n.textContent.trim()!=='1';};f();new MutationObserver(f).observe(n,{childList:true,characterData:true,subtree:true});})();</script>
 </body></html>
