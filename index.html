@@ -364,6 +364,46 @@ html.qc *{animation:none!important;transition:none!important}
 .tall #pic>.gsback,.wide #pic>.gsback{left:19px;top:4px}
 .gsback[hidden]{display:none}
 </style>
+<style>
+/* two letters the app's own font subset does not carry (the names Cot\00e9 and Bj\00f6rkman in the sources), from the same Bricolage Grotesque */
+@font-face{font-family:"Bric";font-weight:400;font-style:normal;font-display:block;src:url(data:font/ttf;base64,AAEAAAAPAIAAAwBwR0RFRgARAAQAAAVEAAAAGEdQT1NEdkx1AAAFXAAAACBHU1VCuPq49AAABXwAAAAqT1MvMmZbWA8AAAF4AAAAYFNUQVRkwVVMAAAFqAAAAFpjbWFwARYBOwAAAfQAAAA8Z2FzcAAAABAAAAU8AAAACGdseWaEJglzAAACQAAAAgBoZWFkI7VAwQAAAPwAAAA2aGhlYQX0AD0AAAE0AAAAJGhtdHgLvgE2AAAB2AAAABpsb2NhAjsCowAAAjAAAAAQbWF4cAASAGUAAAFYAAAAIG5hbWUTuyyyAAAEQAAAANxwb3N0/58AMgAABRwAAAAgAAEAAAABAELjI3hYXw889QADA+gAAAAA2w1LowAAAADnQbE+ABT/ywI7AvAAAAAGAAIAAAAAAAAAAQAAA6L+8gAAApAAFP60AjsAAQAAAAAAAAAAAAAAAAAAAAYAAQAAAAcALAAEADcABAABAAAAAAAAAAAAAAAAAAIAAQAEAikBkAAFAAACigJYAAAASwKKAlgAAAFeADIBNgAAAgsGBQQEAgACBAAAAAIAAAAAAAAAAAAAAABBVExSAMAA6QD2A6L+8gAABIgBkAAAAAEAAAAAAgUClAAAACAADQKQAFYCNAAzAjQAMwJZADMCWQAzAAAAFAAUAAAAAAACAAAAAwAAABQAAwABAAAAFAAEACgAAAAGAAQAAQACAOkA9v//AAAA6QD2////Gf8OAAEAAAAAAAAAAABEAIYAkgDCAM0A8wEAAAQAVv/LAjsCsQADAAcADwArAAAXESERJSERIRMiNTQzMhUUJyY+AzU0JiMiBgYHJzY2MzIWFhUUDgMXVgHl/l4BX/6hiicnKUMEFCQkGSofEB8fDwYUNxwiNyMbJSUXAzUC5v0aQgJi/gEjJCQjcSszIRgfGR8hCRMQMRYWGTElICYcHS0lAAACADP/8wIJAhIAHgApAAAFIi4CNTQ+AjMyHgIHBRYXFjMyPgI3Fw4DAyUmJyYmIyIGBwYBLT1dQCAgPlo6M1Q7HgP+igInKVAgLyEVBlAJJTdIzAEdAgsRPysuRhILDSVGYDw9ZkwpIkdrSANWLjEPGyQVEyQ5KBYBPgMjGykqMC0ZAP//ADP/8wIJAvACJgABAAAABwAGANoAAAACADP/8wImAhIADwAeAAAFIiYmNTQ2NjMyFhYVFAYGJzI2NjU0JiYjIgYGFRQWAS1KcT9DcEVIcUJBcUMwRSUnSDMvRSZXDUF6V1p3PD95WVl4PUsvVjs9WTEsVT1ea///ADP/8wImAsgCJgADAAAABgAFfQAAAgAUAmQBTALIAAsAFwAAASImNTQ2MzIWFRQGIyImNTQ2MzIWFRQGARMcHR4bHB0e4RseHhsbHh4CZBcbGRkYGhsXFxsZGRgaGxcAAAEAFAJVAMAC8AADAAATIzczYU1IZAJVmwAAAAAIAGYAAwABBAkAAQAmAAAAAwABBAkAAgAOACYAAwABBAkBAAAYADQAAwABBAkBAQAMAEwAAwABBAkBAgAKAFgAAwABBAkBBQAOACYAAwABBAkBCwAIAGIAAwABBAkBEwAMAGoAQgByAGkAYwBvAGwAYQBnAGUAIABHAHIAbwB0AGUAcwBxAHUAZQBSAGUAZwB1AGwAYQByAE8AcAB0AGkAYwBhAGwAIABzAGkAegBlAFcAZQBpAGcAaAB0AFcAaQBkAHQAaAAxADQAcAB0AE4AbwByAG0AYQBsAAMAAAAAAAD/nAAyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAB//8ADwABAAAADAAAAAAAAAABAAIAAwABAAAAAQABAAAACgAcAB4AAURGTFQACAAEAAAAAP//AAAAAAAAAAEAAAAKACYAKAACREZMVAAObGF0bgAYAAQAAAAA//8AAAAAAAAAAAAAAAAAAQABAAgAAwAAABQAAwAAACwAAm9wc3oBAAAAd2R0aAECAAF3Z2h0AQEAAgAGABIAHgABAAAAAAELAA4AAAABAAEAAgETAGQAAAADAAIAAgEFAZAAAAK8AAAAAA==) format("truetype");unicode-range:U+00E9,U+00F6}
+@font-face{font-family:"Bric";font-weight:700;font-style:normal;font-display:block;src:url(data:font/ttf;base64,AAEAAAAPAIAAAwBwR0RFRgARAAQAAAVAAAAAGEdQT1NEdkx1AAAFWAAAACBHU1VCuPq49AAABXgAAAAqT1MvMmeMWBMAAAF4AAAAYFNUQVRkxFO4AAAFpAAAAFZjbWFwARYBOwAAAfQAAAA8Z2FzcAAAABAAAAU4AAAACGdseWa3sv4UAAACQAAAAf5oZWFkI8JA0QAAAPwAAAA2aGhlYQYAABsAAAE0AAAAJGhtdHgL8QDxAAAB2AAAABpsb2NhAjgCoAAAAjAAAAAQbWF4cAASAGUAAAFYAAAAIG5hbWUTaiuLAAAEQAAAANZwb3N0/58AMgAABRgAAAAgAAEAAAABAEJ5sZVcXw889QADA+gAAAAA2w1LowAAAADnQbE+ABT/zQJHAv4AAQAGAAIAAAAAAAAAAQAAA6L+8gAAApEAFP6RAkcAAQAAAAAAAAAAAAAAAAAAAAYAAQAAAAcALAAEADcABAABAAAAAAAAAAAAAAAAAAIAAQAEAkUCvAAFAAACigJYAAAASwKKAlgAAAFeADIBOwAAAgsGBQQEAgACBAAAAAIAAAAAAAAAAAAAAABBVExSAKAA6QD2A6L+8gAABIgBkAAAAAEAAAAAAg0ClAAAACAADQKRAEkCRQAlAkUAJQJhACUCYQAlAAAAFAAUAAAAAAACAAAAAwAAABQAAwABAAAAFAAEACgAAAAGAAQAAQACAOkA9v//AAAA6QD2////Gf8OAAEAAAAAAAAAAABEAIUAkQDBAMwA8gD/AAQASf/NAkcCvgADAAcADwArAAAXESERJSERIRMiNTQzMhUUJyY+AzU0JiMiBgYHJzY2MzIWFhUUDgMXSQH+/l4BRv66hjY2N10CER0eFBwXDR4dDwQYNBkhOCIXISAWAjMC8f0PXAI5/iMwMDAwgyAoGBMZExcWBw0KRw4PGC4kHSUZFh8YAAACACX/8gIjAhsAHgApAAAFIi4CNTQ+AjMyHgIHBRYXFjMyPgI3Fw4DAzcmJyYmIyIGBwYBNkFlRiUjRGI+PF4/HQT+kQQhJT0cJxkPBX0JIzpRuecBCA41ICY6EAcOJERkPz5pTSonTnFJBEMiKA8YHg8bJTsrFwFFAxsUIiAoJhL//wAl//ICIwL+AiYAAQAAAAcABgDSAAAAAgAl//ICPQIbAA8AHgAABSImJjU0NjYzMhYWFRQGBicyNjY1NCYmIyIGBhUUFgEwT3hERXlNT3lFR3lIJzUbHTgrJTYcRA4/e1xcej0+e1xdezxrJEk0N00pI0k1VVj//wAl//ICPQLfAiYAAwAAAAYABW0BAAIAFAJiAW8C3gALABcAAAEiJjU0NjMyFhUUBiMiJjU0NjMyFhUUBgEpICcnICAmJ+0gJyYhHygnAmIcIiEdHSEjGxsjIR0dISIcAAABABQCVQDuAv4AAwAAEyM3M4JuS48CVakAAAAAAAAIAGYAAwABBAkAAQAmAAAAAwABBAkAAgAIACYAAwABBAkBAAAYAC4AAwABBAkBAQAMAEYAAwABBAkBAgAKAFIAAwABBAkBCAAIACYAAwABBAkBCwAIAFwAAwABBAkBEwAMAGQAQgByAGkAYwBvAGwAYQBnAGUAIABHAHIAbwB0AGUAcwBxAHUAZQBCAG8AbABkAE8AcAB0AGkAYwBhAGwAIABzAGkAegBlAFcAZQBpAGcAaAB0AFcAaQBkAHQAaAAxADQAcAB0AE4AbwByAG0AYQBsAAAAAwAAAAAAAP+cADIAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAPAAEAAAAMAAAAAAAAAAEAAgADAAEAAAABAAEAAAAKABwAHgABREZMVAAIAAQAAAAA//8AAAAAAAAAAQAAAAoAJgAoAAJERkxUAA5sYXRuABgABAAAAAD//wAAAAAAAAAAAAAAAAABAAEACAADAAAAFAADAAAALAACb3BzegEAAAB3ZHRoAQIAAXdnaHQBAQACAAYAEgAeAAEAAAAAAQsADgAAAAEAAQACARMAZAAAAAEAAgAAAQgCvAAAAAA=) format("truetype");unicode-range:U+00E9,U+00F6}
+/* The chapter "How anaesthetic gases get into the blood": its few rules of its own, in the app's colours and type.
+   #app carries the scene's id in data-s, so these touch no other scene. */
+#app[data-s^="g_"] #cv{touch-action:none;touch-action:pinch-zoom}
+#app[data-s^="g_"] #cv.gdrag{cursor:ew-resize}
+.gm{font-size:35px;line-height:1;letter-spacing:-.03em;margin:2px 0 10px;text-wrap:balance}
+.tall .gm{font-size:44px}.wide .gm{font-size:58px}
+@media (max-width:679px) and (max-height:700px){.gm{font-size:29px;margin-bottom:8px}}
+.geq{display:inline-block;font-weight:700;font-size:16.5px;line-height:1.3;background:var(--tube);border:2px solid var(--ink);border-radius:8px;padding:6px 12px 7px;margin:10px 0 0}
+.tall .geq,.wide .geq{font-size:19px}
+.plc.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plc.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plc.g5{grid-template-columns:repeat(6,minmax(0,1fr))}.plc.g5 button{grid-column:span 2}.plc.g5 button:nth-child(n+4){grid-column:span 3}
+.plc.gt{margin-top:8px}
+#ctl .sl+.plc{margin-top:4px}
+.opts.one{grid-template-columns:minmax(0,1fr);max-width:620px}
+.opts.one .opt{min-height:46px}
+.gnote{margin:10px 0 4px;font-size:15px;line-height:1.36;max-width:66ch}
+.gmodel{margin-top:14px;padding-top:10px;border-top:2px solid var(--rule);max-width:70ch}
+.gmodel p{margin:0 0 8px;font-size:14.5px;line-height:1.38}
+.gmodel .prac-h{font-size:16px;margin-bottom:6px}
+.tall .gnote,.wide .gnote{font-size:17px}.tall .gmodel p,.wide .gmodel p{font-size:16px}
+#app[data-s="g_vq"]:not(.tall):not(.wide) #ctl.on{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+#app[data-s="g_vq"]:not(.tall):not(.wide) #ctl .sl+.sl{margin-top:0}
+#app[data-s="g_vq"] #ctl .plc,#app[data-s="g_case"] #ctl .plc{grid-column:1/-1}
+.verdict .ans.w{white-space:normal;line-height:1.25}
+#app[data-s="g_case"]:not(.tall):not(.wide) #ctl.on{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+#app[data-s="g_case"]:not(.tall):not(.wide) #ctl .sl+.sl{margin-top:0}
+.refs .rf.g0{display:flex;align-items:center;min-height:44px;padding:5px 0;border-bottom:1px solid var(--rule)}
+#app[data-x="g_lab"] #ctl.on{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+#app[data-x="g_lab"] #ctl .sl+.sl{margin-top:0}
+#app[data-x="g_lab"] #ctl .sl:nth-child(5),#app[data-x="g_lab"] #ctl .plc{grid-column:1/-1}
+#app[data-x="g_lab"].tall .slh label,#app[data-x="g_lab"].wide .slh label{font-size:15px}
+#app[data-x="g_lab"].tall .slh output,#app[data-x="g_lab"].wide .slh output{font-size:17px}
+.glsel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:520px;margin:10px 0 2px}
+.glsel .gsel{margin:0;max-width:none;min-width:0}
+</style>
 </head>
 <body>
 <div id="app">
@@ -3274,7 +3314,7 @@ html.qc *{animation:none!important;transition:none!important}
     if (SC[si].extra && cur >= 0 && cur < NL) from = { si: cur, s: step };
     ret = null;
     cur = si; sc = SC[si]; S = E.S = {}; P = targetAt(0); tws = []; alph = {}; M = null; mkey = ''; tScene = now(); step = 0; picked = {}; slip = null; monKey = ''; mon.innerHTML = ''; monEls = [];
-    $('name').textContent = sc.name; $('num').textContent = sc.extra ? '' : si + 1; $('menu').classList.toggle('x', !!sc.extra); app.setAttribute('data-x', sc.extra ? sc.id : ''); app.classList.toggle('ctlfirst', !!sc.ctlFirst); var cred = document.querySelector('#sheet .cred').textContent; $('info-src').innerHTML = sc.src && sc.src.replace(/<[^>]+>/g, '').trim() !== cred ? sc.src : '';   // the title scene's source line is the credit line, already on the sheet
+    $('name').textContent = sc.name; $('num').textContent = sc.extra ? '' : si + 1; $('menu').classList.toggle('x', !!sc.extra); app.setAttribute('data-x', sc.extra ? sc.id : ''); app.setAttribute('data-s', sc.id); app.classList.toggle('ctlfirst', !!sc.ctlFirst); var cred = document.querySelector('#sheet .cred').textContent; $('info-src').innerHTML = sc.src && sc.src.replace(/<[^>]+>/g, '').trim() !== cred ? sc.src : '';   // the title scene's source line is the credit line, already on the sheet
     document.title = sc.name === 'Air meets blood' ? sc.name : sc.name + ' · Air meets blood';
     app.classList.toggle('nopic', !CROPS[sc.id] && !OV[sc.id]);
     if (sc.enter) sc.enter(S);
@@ -3432,7 +3472,7 @@ html.qc *{animation:none!important;transition:none!important}
   sheet.addEventListener('click', function (ev) { if (ev.target === sheet) sheet.hidden = true; });
   $('menu').addEventListener('click', function () {
     var item = function (s, i) { return '<li><button data-i="' + i + '"' + (i === cur ? ' aria-current="true"' : '') + '><span>' + (i < NL ? i + 1 : '') + '</span>' + s.name + '</button></li>'; };
-    $('scenes').innerHTML = '<li class="grp">Practise</li>' + SC.slice(NL).map(function (s, j) { return item(s, NL + j); }).join('') + '<li class="grp">The lecture</li>' + SC.slice(0, NL).map(item).join('');
+    $('scenes').innerHTML = '<li class="grp">Practise</li>' + SC.slice(NL).map(function (s, j) { return item(s, NL + j); }).join('') + '<li class="grp">The lecture</li>' + SC.slice(0, NL).map(function (s, i) { return (s.grp ? '<li class="grp">' + s.grp + '</li>' : '') + item(s, i); }).join('');
     list.hidden = false; var c = list.querySelector('[aria-current]'); if (c) c.scrollIntoView({ block: 'center' });
   });
   $('prac').addEventListener('click', function () {      // the practise screens, one tap from the bottom bar on every screen
@@ -4050,6 +4090,1122 @@ html.qc *{animation:none!important;transition:none!important}
       [].forEach.call(ctl.querySelectorAll('[data-off]'), function (b) { b.addEventListener('click', function () { X.S().off = +b.getAttribute('data-off'); X.rerender(); }); });
     };
   })();
+})();
+</script>
+<script>/* Uptake of inhaled anaesthetics for "Air meets blood" (the chapter "How anaesthetic gases get into the blood").
+   The classical multi-compartment model of Eger and of Mapleson: alveolar gas at FRC, and tissue groups in parallel,
+   each a well-stirred volume reached by its share of the cardiac output: the brain, the other vessel-rich organs,
+   muscle and fat. Mixed venous blood is the flow-weighted mean of the blood leaving the groups.
+
+   Lung, per gas g (F is a fraction of the total gas pressure):
+     FRC dFA/dt = VA (FI - FA) + (sum of all uptakes) FI - Ug          Ug = lambda_g Qp (FA - Fpa)
+   The lung volume is constant and VA is the expired alveolar ventilation, as when the end-tidal carbon dioxide is
+   held constant, so the gas taken up by the blood is replaced by extra inspired gas: that term is the concentration
+   effect, and with two gases the second gas effect (Stoelting and Eger 1969). With hold: 'inspired' the inspired
+   alveolar ventilation is held instead and less is breathed out, the other way of conserving volume
+   (Korman and Mapleson 1997); the term is then (sum of all uptakes) FA and both effects are smaller.
+   Shunts: a fraction rl of the systemic venous return misses the lung (right to left), so
+     Fa = (1 - rl) FA + rl Fv.
+   A fraction lr of the pulmonary flow is blood that has just left the lung (left to right). It raises the pulmonary
+   flow and the level of the blood entering the lung together, and the uptake comes out unchanged.
+   Tissue group i:  Vi lambda_i dPi/dt = Qi (Fa - Pi)      lambda_i is the tissue/blood partition coefficient.
+
+   Partition coefficients at 37 C, adults: Stoelting's Handbook of Pharmacology and Physiology in Anesthetic Practice,
+   3rd ed, table 4-3 (from Eger 1993 and Yasuda, Targ and Eger 1989). The brain/blood value is used for all the
+   vessel-rich organs.
+   Children: blood/gas of halothane and isoflurane scaled by the ratios measured by Lerman et al 1984
+   (newborn 0.81 and 0.82 of adult, child of 3 to 7 years 0.90 and 0.88); sevoflurane unchanged (Malviya and Lerman 1990);
+   desflurane and nitrous oxide unchanged (no measurements in children).
+   Vessel-rich tissue/gas solubility of halothane and isoflurane in the infant: half the adult value (Lerman et al 1986,
+   as summarised by Anderson, Lerman and Cote 2019).
+   Organ weights, organ blood flows and the children's cardiac outputs: Bjorkman, Br J Clin Pharmacol 2005;59:691
+   (reference males: 6 months, 5 years, adult), grouped as Eger grouped them. A kilogram of tissue is taken as a litre.
+   The brain keeps its own tabulated blood flow whatever the cardiac output (never more than half of it); the other
+   groups share the rest in the proportions of their tabulated flows.
+   Children's alveolar ventilation: the CO2 production measured by Lindahl 1989 (4.8 x kg + 6.4 mL/min) cleared at a
+   PaCO2 of 40 mmHg. Children's FRC under anaesthesia: von Ungern-Sternberg et al 2006 (21.3 and 25.6 mL/kg).
+   The adult is the lecture's: 4.4 L/min of alveolar ventilation, 5 L/min of blood, FRC 2.3 L less the fifth lost at induction. */
+(function (root) {
+  'use strict';
+
+  var AGENTS = {
+    n2o:  { id: 'n2o',  name: 'Nitrous oxide', bg: 0.46, tb: { brn: 1.1, vro: 1.1, mus: 1.2, fat: 2.3 } },
+    des:  { id: 'des',  name: 'Desflurane',    bg: 0.42, tb: { brn: 1.3, vro: 1.3, mus: 2.0, fat: 27.2 } },
+    sevo: { id: 'sevo', name: 'Sevoflurane',   bg: 0.69, tb: { brn: 1.7, vro: 1.7, mus: 3.1, fat: 47.5 } },
+    iso:  { id: 'iso',  name: 'Isoflurane',    bg: 1.46, tb: { brn: 1.6, vro: 1.6, mus: 2.9, fat: 44.9 } },
+    hal:  { id: 'hal',  name: 'Halothane',     bg: 2.54, tb: { brn: 1.9, vro: 1.9, mus: 3.4, fat: 51.1 } }
+  };
+  var ORDER = ['n2o', 'des', 'sevo', 'iso', 'hal'], GROUPS = ['brn', 'vro', 'mus', 'fat'];
+
+  /* g: [litres, blood flow in L/min as tabulated by Bjorkman].
+     brn, the brain.
+     vro, the other vessel-rich organs. Litres: heart, liver, kidneys, stomach, intestines, spleen and pancreas.
+          Flow: those organs, and all the flow that goes neither to the brain, to muscle and skin nor to fat
+          (bronchial flow and the small well-perfused tissues of the table's remainder), as in Eger's grouping.
+     mus, muscle and skin.   fat, adipose tissue and yellow marrow.   Bone and the rest of the remainder have no flow.
+     Tabulated flows, as shares of the tabulated cardiac output (brain and other vessel-rich, muscle, fat):
+     adult 71%, 23% and 6% (Eger: 75, 19 and 6);  child 85%, 11% and 4%;  infant 87%, 7% and 5%. */
+  var AGES = {
+    adult:  { id: 'adult',  label: 'Adult',  kg: 73,   va: 4.4,   co: 5.0,  frc: 1.84,
+              g: { brn: [1.45, 0.783], vro: [3.90, 4.0567], mus: [32.3, 1.527],  fat: [16.98, 0.4075] },
+              bg: { hal: 1, iso: 1 }, vrgGas: { hal: 1, iso: 1 } },
+    child:  { id: 'child',  label: 'Child',  kg: 18.7, va: 2.07,  co: 2.88, frc: 0.479,
+              g: { brn: [1.29, 1.0449], vro: [1.27, 1.4059], mus: [6.15, 0.3064], fat: [5.16, 0.1238] },
+              bg: { hal: 2.39 / 2.65, iso: 1.28 / 1.46 }, vrgGas: { hal: 1, iso: 1 } },
+    infant: { id: 'infant', label: 'Infant', kg: 8.03, va: 0.969, co: 1.35, frc: 0.171,
+              g: { brn: [0.75, 0.525], vro: [0.50, 0.6515], mus: [1.64, 0.0991], fat: [2.97, 0.0713] },
+              bg: { hal: 2.14 / 2.65, iso: 1.19 / 1.46 }, vrgGas: { hal: 0.5, iso: 0.5 } }
+  };
+
+  function bloodGas(agent, age) { var A = AGENTS[agent], G = AGES[age || 'adult']; return A.bg * (G.bg[agent] || 1); }
+  function tissueBlood(agent, age, grp) {
+    var A = AGENTS[agent], G = AGES[age || 'adult'], t = A.tb[grp];
+    if ((grp === 'brn' || grp === 'vro') && G.vrgGas[agent] && G.vrgGas[agent] !== 1) t = t * G.vrgGas[agent] / (G.bg[agent] || 1);   // tissue/gas halved, blood/gas lower
+    return t;
+  }
+  /* blood flow to each group, L/min, at a cardiac output of co: the brain keeps its own flow, the rest is shared */
+  function flows(age, co) {
+    var G = AGES[age].g, Q = co === undefined ? AGES[age].co : co, qb = Math.min(G.brn[1], 0.5 * Q), rest = G.vro[1] + G.mus[1] + G.fat[1], r = (Q - qb) / rest;
+    return { brn: qb, vro: G.vro[1] * r, mus: G.mus[1] * r, fat: G.fat[1] * r };
+  }
+  function shares(age, co) { var f = flows(age, co), Q = co === undefined ? AGES[age].co : co, o = {}, k; for (k in f) o[k] = f[k] / Q; return o; }
+
+  /* o: { age, agent, fi (fraction), n2o (fraction of nitrous oxide given with a vapour, 0 for none),
+          va, co, frc (default: the age's own), rl, lr (0..1), hold ('inspired' or nothing), min (length of the run), every (seconds between samples) }
+     Returns the levels as fractions of the inspired level:
+       A alveolar, a arterial, b brain, o other vessel-rich organs, v mixed venous, m muscle, f fat; u is the uptake in L/min.
+     With n2o > 0 and a vapour as the agent, N holds the same for nitrous oxide. */
+  function run(o) {
+    var age = AGES[o.age || 'adult'], VA = o.va === undefined ? age.va : o.va, Q = o.co === undefined ? age.co : o.co, FRC = o.frc === undefined ? age.frc : o.frc;
+    var rl = Math.max(0, Math.min(0.95, o.rl || 0)), lr = Math.max(0, Math.min(0.95, o.lr || 0));
+    var holdIn = o.hold === 'inspired';        // the inspired alveolar ventilation is held and less is breathed out (a ventilator that fixes the inspired volume)
+    var sh = shares(age.id, Q), gases = [{ id: o.agent, fi: o.fi === undefined ? 0.01 : o.fi }];
+    if (o.n2o > 0 && o.agent !== 'n2o') gases.push({ id: 'n2o', fi: o.n2o });
+    var nG = gases.length, nT = GROUPS.length, n = nG * (nT + 1), i, g, k;
+    var lam = [], kT = [], w = [], fi = [];
+    for (k = 0; k < nT; k++) w.push(sh[GROUPS[k]]);
+    for (g = 0; g < nG; g++) {
+      lam.push(bloodGas(gases[g].id, age.id)); fi.push(gases[g].fi); kT.push([]);
+      for (k = 0; k < nT; k++) kT[g].push(Q * w[k] / (age.g[GROUPS[k]][0] * tissueBlood(gases[g].id, age.id, GROUPS[k])));   // 1/min
+    }
+    var Qeff = (1 - rl) * Q;                    // systemic venous blood that passes the lung
+    var Qp = Qeff / (1 - lr);                   // pulmonary blood flow, with the recirculated share added
+    var kMax = (VA + lam[0] * Qeff) / FRC; for (g = 0; g < nG; g++) { kMax = Math.max(kMax, (VA + lam[g] * Qeff) / FRC); for (k = 0; k < nT; k++) kMax = Math.max(kMax, kT[g][k]); }
+    var T = o.min || 10, every = (o.every || 2) / 60, dt = Math.min(every, 0.5 / kMax, 1 / 240), sub = Math.max(1, Math.ceil(every / dt)); dt = every / sub;
+    var y = new Float64Array(n), k1 = new Float64Array(n), k2 = new Float64Array(n), k3 = new Float64Array(n), k4 = new Float64Array(n), yt = new Float64Array(n), U = new Float64Array(nG), FV = new Float64Array(nG);
+    function f(y, d) {
+      var sumU = 0, g, k, b;
+      for (g = 0; g < nG; g++) {
+        b = g * (nT + 1); var fv = 0; for (k = 0; k < nT; k++) fv += w[k] * y[b + 1 + k];
+        var fpa = (1 - lr) * fv + lr * y[b];    // blood entering the lung: systemic venous blood with the recirculated share
+        FV[g] = fv; U[g] = lam[g] * Qp * (y[b] - fpa); sumU += U[g];
+      }
+      for (g = 0; g < nG; g++) {
+        b = g * (nT + 1);
+        d[b] = (VA * (fi[g] - y[b]) + sumU * (holdIn ? y[b] : fi[g]) - U[g]) / FRC;
+        var fa = (1 - rl) * y[b] + rl * FV[g];
+        for (k = 0; k < nT; k++) d[b + 1 + k] = kT[g][k] * (fa - y[b + 1 + k]);
+      }
+    }
+    var N = Math.round(T / every), out = [], s, j, m;
+    function series() { return { A: new Float32Array(N + 1), a: new Float32Array(N + 1), b: new Float32Array(N + 1), o: new Float32Array(N + 1), v: new Float32Array(N + 1), m: new Float32Array(N + 1), f: new Float32Array(N + 1), u: new Float32Array(N + 1) }; }
+    for (g = 0; g < nG; g++) out.push(series());
+    var t = new Float32Array(N + 1), vi = new Float32Array(N + 1);
+    function rec(j) {
+      f(y, k1); t[j] = j * every; var su = 0;
+      for (var g = 0; g < nG; g++) {
+        var b = g * (nT + 1), S = out[g], F = fi[g] || 1;
+        S.A[j] = y[b] / F; S.v[j] = FV[g] / F; S.a[j] = ((1 - rl) * y[b] + rl * FV[g]) / F;
+        S.b[j] = y[b + 1] / F; S.o[j] = y[b + 2] / F; S.m[j] = y[b + 3] / F; S.f[j] = y[b + 4] / F; S.u[j] = U[g]; su += U[g];
+      }
+      vi[j] = holdIn ? VA : VA + su;            // inspired alveolar ventilation, L/min
+    }
+    rec(0);
+    for (j = 1; j <= N; j++) {
+      for (s = 0; s < sub; s++) {
+        f(y, k1); for (m = 0; m < n; m++) yt[m] = y[m] + 0.5 * dt * k1[m];
+        f(yt, k2); for (m = 0; m < n; m++) yt[m] = y[m] + 0.5 * dt * k2[m];
+        f(yt, k3); for (m = 0; m < n; m++) yt[m] = y[m] + dt * k3[m];
+        f(yt, k4); for (m = 0; m < n; m++) y[m] += dt / 6 * (k1[m] + 2 * k2[m] + 2 * k3[m] + k4[m]);
+      }
+      rec(j);
+    }
+    var R = out[0]; R.t = t; R.vi = vi; R.every = every; R.n = N; R.N = nG > 1 ? out[1] : null; if (R.N) { R.N.t = t; R.N.every = every; R.N.n = N; }
+    R.par = { age: age.id, agent: o.agent, fi: fi[0], n2o: nG > 1 ? fi[1] : 0, va: VA, co: Q, frc: FRC, rl: rl, lr: lr, qp: Qp, lam: lam[0], shares: sh };
+    return R;
+  }
+
+  /* the value of a series at a time in minutes, and the first time a series reaches a level */
+  function at(R, key, min) { var S = R[key], x = min / R.every, i = Math.floor(x); if (i >= R.n) return S[R.n]; if (i < 0) return S[0]; return S[i] + (S[i + 1] - S[i]) * (x - i); }
+  function timeTo(R, key, level) {
+    var S = R[key]; for (var i = 1; i <= R.n; i++) if (S[i] >= level) return (i - 1 + (level - S[i - 1]) / ((S[i] - S[i - 1]) || 1)) * R.every;
+    return Infinity;
+  }
+
+  root.GAS = { AGENTS: AGENTS, ORDER: ORDER, AGES: AGES, GROUPS: GROUPS, bloodGas: bloodGas, tissueBlood: tissueBlood, flows: flows, shares: shares, run: run, at: at, timeTo: timeTo };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>/* Words for the chapter "How anaesthetic gases get into the blood", in the lecture's voice.
+   Every model figure in them is computed here from the same engine that draws the curves (uptake.js),
+   so the words and the pictures cannot disagree. Measured figures are typed in with their source beside them.
+   The figures are worked out the first time a scene of the chapter is opened, not when the app starts: the lecture
+   opens as quickly as before. Only the number of steps in each scene and the answers on offer are fixed at the start. */
+(function (root) {
+  'use strict';
+  var LEN = { g_open: 1, g_race: 5, g_sol: 6, g_n2o: 5, g_vq: 5, g_kids: 6, g_rl: 7, g_lr: 3, g_case: 6, g_quiz: 11, g_refs: 1 };   // steps in each scene
+  var DOSE = { n2o: 0.70, des: 0.06, sevo: 0.02, iso: 0.012, hal: 0.008 };     // the inspired fraction each agent is shown at
+  var SH = 0.4;                                                                 // the shunt of the right-to-left scene
+  var CASE = { fi: 0.08, tN: 51, tL: 53, tR: 99, sdN: 11.3, sdL: 12.0, sdR: 12.3, shunt: 0.5,   // Hasija et al 2016: seconds to induction, mean and SD, 31 children a group
+    et: { t: [15, 30, 45], normal: [2.9, 4.4, 4.3], cyan: [4.3, 4.7, 5.0] } };   // their end-tidal sevoflurane, %, before any child was asleep
+  function pn(x) { return Math.round(100 * x); }                 // a share of the inspired level, as a whole number
+  function pc(x) { return pn(x) + '%'; }
+  function part(x) { return x >= 0.085 && x < 0.115 ? 'a tenth' : x >= 0.175 && x < 0.225 ? 'a fifth' : x >= 0.235 && x < 0.265 ? 'a quarter' : x >= 0.31 && x < 0.355 ? 'a third' : pc(x); }   // a share in words where a plain fraction is honest
+  function f1(x) { return (Math.round(x * 10 + 1e-7) / 10).toFixed(1); }
+  function f2(x) { return (Math.round(x * 100) / 100).toFixed(2); }
+  function secs(min) { return Math.round(min * 60); }
+
+  function build(G) {
+    var memo = {};
+    function run(o, len) {
+      var p = { age: o.age || 'adult', agent: o.agent, fi: o.fi === undefined ? DOSE[o.agent] : o.fi, n2o: o.n2o || 0, rl: o.rl || 0, lr: o.lr || 0, min: len || 10, every: 1 };
+      if (o.va !== undefined) p.va = o.va; if (o.co !== undefined) p.co = o.co; if (o.frc !== undefined) p.frc = o.frc;
+      var k = JSON.stringify(p); return memo[k] || (memo[k] = G.run(p));
+    }
+    function at(o, key, min) { return G.at(run(o, min > 10 ? 30 : 10), key, min); }
+    var AD = G.AGES.adult, CH = G.AGES.child, INF = G.AGES.infant, n = {};
+    function lam(a, age) { return G.bloodGas(a, age || 'adult'); }
+    function knee(a, va, co) { va = va === undefined ? AD.va : va; co = co === undefined ? AD.co : co; return va / (va + lam(a) * co); }
+
+    /* ---- the race ---- */
+    var sv = { agent: 'sevo' };
+    n.A2 = at(sv, 'A', 2); n.b2 = at(sv, 'b', 2); n.v2 = at(sv, 'v', 2); n.b5 = at(sv, 'b', 5); n.b10 = at(sv, 'b', 10); n.m30 = at(sv, 'm', 30); n.f30 = at(sv, 'f', 30);
+    n.brainShare = G.shares('adult').brn; n.brainTau = AD.g.brn[0] * G.tissueBlood('sevo', 'adult', 'brn') / G.flows('adult').brn;
+
+    /* ---- solubility ---- */
+    n.des5 = at({ agent: 'des' }, 'A', 5); n.hal5 = at({ agent: 'hal' }, 'A', 5);
+    n.out = lam('sevo') * AD.co; n.kneeS = knee('sevo'); n.kneeD = knee('des'); n.kneeH = knee('hal');
+    n.A10 = at(sv, 'A', 10); n.out10 = n.out * (1 - at(sv, 'v', 10) / at(sv, 'A', 10));
+
+    /* ---- nitrous oxide ---- */
+    var N70 = run({ agent: 'n2o', fi: 0.7 }, 30), up1 = 0, i;
+    for (i = 0; i < 60; i++) up1 += (N70.u[i] + N70.u[i + 1]) / 2 / 60;        // litres taken up in the first minute
+    n.N70_2 = G.at(N70, 'A', 2); n.N1_2 = at({ agent: 'n2o', fi: 0.01 }, 'A', 2); n.des2 = at({ agent: 'des' }, 'A', 2);
+    n.up1 = up1; n.viMax = 0; for (i = 0; i <= N70.n; i++) n.viMax = Math.max(n.viMax, N70.vi[i]);
+    n.sg2 = at({ agent: 'sevo', n2o: 0.7 }, 'A', 2);
+
+    /* ---- ventilation and cardiac output ---- */
+    n.kneeCO2 = knee('sevo', AD.va, 2 * AD.co); n.A2co2 = at({ agent: 'sevo', co: 2 * AD.co }, 'A', 2); n.A2coH = at({ agent: 'sevo', co: AD.co / 2 }, 'A', 2);
+    n.kneeVA2 = knee('sevo', 2 * AD.va); n.A2va2 = at({ agent: 'sevo', va: 2 * AD.va }, 'A', 2);
+    n.gainH = at({ agent: 'hal', va: 2 * AD.va }, 'A', 2) - at({ agent: 'hal' }, 'A', 2); n.gainD = at({ agent: 'des', va: 2 * AD.va }, 'A', 2) - at({ agent: 'des' }, 'A', 2);
+    n.frcA = at(sv, 'A', 0.25); n.frcB = at({ agent: 'sevo', frc: AD.frc / 2 }, 'A', 0.25); n.frc2 = at({ agent: 'sevo', frc: AD.frc / 2 }, 'A', 2);
+
+    /* ---- children ---- */
+    function hal(age) { return { agent: 'hal', age: age }; }
+    n.hb2a = at(hal('adult'), 'b', 2); n.hb2i = at(hal('infant'), 'b', 2);
+    n.hA2i = at(hal('infant'), 'A', 2); n.hA2c = at(hal('child'), 'A', 2); n.hA2a = at(hal('adult'), 'A', 2);
+    n.hA5i = at(hal('infant'), 'A', 5); n.hA5a = at(hal('adult'), 'A', 5);
+    n.vfI = INF.va / INF.frc; n.vfA = AD.va / AD.frc;
+    n.vrI = G.shares('infant').brn + G.shares('infant').vro; n.vrA = G.shares('adult').brn + G.shares('adult').vro;
+    n.sA2i = at({ agent: 'sevo', age: 'infant' }, 'A', 2); n.sA2a = at({ agent: 'sevo', age: 'adult' }, 'A', 2);
+
+    /* ---- right-to-left shunt: a child of five, 40% ---- */
+    function ch(a, rl) { return { agent: a, age: 'child', rl: rl || 0 }; }
+    n.rA2 = at(ch('sevo', SH), 'A', 2); n.rv2 = at(ch('sevo', SH), 'v', 2); n.ra2 = at(ch('sevo', SH), 'a', 2); n.rA2n = at(ch('sevo'), 'A', 2);
+    n.da0 = at(ch('des'), 'a', 2); n.da1 = at(ch('des', SH), 'a', 2); n.ha0 = at(ch('hal'), 'a', 2); n.ha1 = at(ch('hal', SH), 'a', 2);
+    function t50(a, rl) { return G.timeTo(run(ch(a, rl), 30), 'a', 0.5); }
+    n.dt0 = t50('des'); n.dt1 = t50('des', SH); n.st0 = t50('sevo'); n.st1 = t50('sevo', SH); n.ht0 = t50('hal'); n.ht1 = t50('hal', SH);
+
+    /* ---- left-to-right ---- */
+    n.qp = run({ agent: 'sevo', age: 'child', lr: 0.5 }).par.qp;
+
+    /* ---- the measured children (Hasija et al 2016): 8% sevoflurane, the child of five ---- */
+    function cs(rl) { return { agent: 'sevo', age: 'child', fi: CASE.fi, rl: rl || 0 }; }
+    n.asleep = at(cs(0), 'b', CASE.tN / 60);                                       // the brain level the normal child reaches at 51 s
+    n.cT = 60 * G.timeTo(run(cs(CASE.shunt)), 'b', n.asleep); n.cShare = (n.cT - CASE.tN) / (CASE.tR - CASE.tN);
+
+    var W = {};
+    W.g_open = [
+      'This chapter follows an anaesthetic gas along the road that oxygen took in the lecture: from the vaporiser into the alveolus, across into the arterial blood, and on to the brain. Induction is a race along that road, fast in one patient and slow in another. The chapter asks why, and it ends with the patient in whom the race is slowest.'
+    ];
+    W.g_race = [
+      'This adult has just started breathing sevoflurane. Every number in the picture is a share of the inspired level, the concentration you have dialled. Two minutes in, the alveolus has reached ' + pc(n.A2) + ' of it. The blood leaving the alveolus has come into balance with the gas, so it leaves at ' + pc(n.A2) + ' too. The brain, which that blood has to fill, has reached ' + pc(n.b2) + ', and the blood coming back from the body is at ' + pc(n.v2) + '.',
+      'Plot the alveolar level against time and you have the curve from the textbooks, where it is written F<sub>A</sub>/F<sub>I</sub>: the fraction in the alveolus over the fraction inspired. It climbs steeply for half a minute while the breaths wash the gas into the lung. Then it bends at a knee, because the blood is now carrying anaesthetic away almost as fast as the breaths deliver it. After the knee it climbs slowly.',
+      'Now add the arterial blood. The blood leaving a healthy alveolus is in balance with its gas. Where does the arterial curve run?',
+      'On the alveolar curve. In a healthy lung the two levels are the same, which is why the end-tidal figure on your monitor can stand in for the blood. Remember that, because a shunt will break it. The brain is the last runner. It takes about a sixth of the cardiac output, and every three minutes it closes about two-thirds of the gap to the blood that feeds it. It stands at ' + pc(n.b2) + ' at two minutes, ' + pc(n.b5) + ' at five and ' + pc(n.b10) + ' at ten.',
+      'Slide a finger along the chart to read any moment on the monitor. Switch to 30 minutes and two more curves matter: muscle has reached only ' + pc(n.m30) + ' and fat ' + pc(n.f30) + '. Their slow filling is the long tail of the alveolar curve.'
+    ];
+    W.g_sol = [
+      'Blood dissolves some anaesthetics far more readily than others. Let blood and gas come into balance, and a litre of blood holds ' + f2(lam('des')) + ' times as much desflurane as a litre of the gas beside it, and ' + f2(lam('hal')) + ' times as much halothane. That ratio is the blood/gas partition coefficient, and it sorts the agents from the least soluble to the most.',
+      'Halothane dissolves in blood six times as well as desflurane. Which of the two reaches the brain faster?',
+      'Desflurane. The brain responds to partial pressure, so the amount dissolved is the wrong thing to count. Blood that dissolves a lot of halothane carries a lot away from the alveolus, and the alveolar level stays low. The arterial blood and the brain can only follow the alveolus. Five minutes in, desflurane stands at ' + pc(n.des5) + ' of inspired and halothane at ' + pc(n.hal5) + '.',
+      'You can work out where each knee comes. The breaths deliver ' + f1(AD.va) + ' litres of fresh gas to the alveoli each minute. Five litres of blood pass the lung in that minute, and each litre holds as much sevoflurane as ' + f2(lam('sevo')) + ' litres of gas, so the blood strips the anaesthetic out of ' + f1(n.out) + ' litres of gas a minute. The alveolus settles where delivery and removal balance: ' + f1(AD.va) + ' ÷ (' + f1(AD.va) + ' + ' + f1(n.out) + '), which is ' + pc(n.kneeS) + ' of inspired. The same sum gives ' + pc(n.kneeD) + ' for desflurane and ' + pc(n.kneeH) + ' for halothane.',
+      'The slow climb after the knee comes from the tissues. As the brain and the other organs fill, the blood returns to the lung still carrying anaesthetic, and blood that arrives part-full removes less. Ten minutes in, the blood is clearing sevoflurane from only ' + f1(n.out10) + ' litres of gas a minute where it began at ' + f1(n.out) + ', and the alveolar level has crept up to ' + pc(n.A10) + '.',
+      'Pick an agent, and hold a curve to compare it with the next. Nitrous oxide is shown at the 70% it is given at, and it breaks the rule. The next scene shows why.'
+    ];
+    W.g_n2o = [
+      'Nitrous oxide dissolves in blood slightly better than desflurane: its coefficient is ' + f2(lam('n2o')) + ' against ' + f2(lam('des')) + '. By the last scene’s rule it should rise a little more slowly. Given at 70%, does it?',
+      'It rises faster. Two minutes in, nitrous oxide at 70% has reached ' + pc(n.N70_2) + ' of its inspired level and desflurane ' + pc(n.des2) + '. A trace of nitrous oxide, 1%, behaves as its solubility predicts and reaches ' + pc(n.N1_2) + '. The dose makes the difference.',
+      'At 70% the blood takes up a great deal of gas, about ' + Math.round(n.up1 * 10) * 100 + ' mL in the first minute. The lung does not shrink by that volume. The space is filled from the circuit, and the gas that fills it is 70% nitrous oxide. In this model the alveoli take in ' + f1(n.viMax) + ' litres a minute and give back ' + f1(AD.va) + ', and the uptake itself tops up the alveolus. This is the concentration effect.',
+      'The gas drawn in to fill the space carries everything else in the mixture with it. Give sevoflurane with 70% nitrous oxide and its alveolar level at two minutes is ' + pc(n.sg2) + ', where sevoflurane on its own reaches ' + pc(n.A2) + '. This is the second gas effect.',
+      'Add nitrous oxide to the sevoflurane and watch both curves.'
+    ];
+    W.g_vq = [
+      'Two numbers in that sum belong to the patient: the alveolar ventilation that delivers the anaesthetic and the cardiac output that removes it. Take the heart first. A frightened patient arrives with twice the resting cardiac output. What happens to the alveolar level of sevoflurane?',
+      'It rises more slowly. Twice the blood removes twice as much. The knee drops from ' + pc(n.kneeS) + ' to ' + pc(n.kneeCO2) + ', and at two minutes the alveolus is at ' + pc(n.A2co2) + ' where it would have been at ' + pc(n.A2) + '. The opposite case is the dangerous one. In shock, with half the cardiac output, the alveolus reaches ' + pc(n.A2coH) + ' at two minutes, the brain keeps its own blood flow, and the usual setting delivers more than you intended.',
+      'Now take the breathing. Double the alveolar ventilation and delivery doubles. The knee rises from ' + pc(n.kneeS) + ' to ' + pc(n.kneeVA2) + ', and the level at two minutes from ' + pc(n.A2) + ' to ' + pc(n.A2va2) + '. The more soluble the agent, the more it gains, because it started further from the top: halothane gains ' + pn(n.gainH) + ' points at two minutes and desflurane ' + pn(n.gainD) + '.',
+      'One more number shapes the first half minute. Before the alveolar level can rise, the breaths have to wash through the gas already in the lung, the functional residual capacity or FRC. Halve the FRC and the alveolus is at ' + pc(n.frcB) + ' after 15 seconds, where it was at ' + pc(n.frcA) + '. By two minutes the two curves have met, because the balance of delivery and removal is the same.',
+      'Set the breathing, the heart and the FRC, and hold a curve to compare two settings.'
+    ];
+    W.g_kids = [
+      'Three patients breathe the same halothane mixture: an infant of six months, a child of five and an adult. Two minutes in, the adult’s brain has reached ' + pc(n.hb2a) + ' of the inspired level. Where is the infant’s?',
+      'About ' + pc(n.hb2i) + ', twice the adult’s. The alveolar level leads the way: two minutes in it is ' + pc(n.hA2i) + ' in the infant, ' + pc(n.hA2c) + ' in the child and ' + pc(n.hA2a) + ' in the adult. Measurement agrees. In seven infants under three months the expired halothane reached 67% of inspired at five minutes, and at that moment the model gives its six-month infant ' + pc(n.hA5i) + ' and its adult ' + pc(n.hA5a) + '.',
+      'Three things make the infant fast. The first is breathing. For every litre of FRC the infant moves ' + f1(n.vfI) + ' litres of alveolar gas a minute and the adult ' + f1(n.vfA) + ', so the infant’s lung is washed through more than twice as quickly.',
+      'The second is where the blood goes. The brain, heart, liver, gut and kidneys take ' + pc(n.vrI) + ' of the infant’s cardiac output and ' + pc(n.vrA) + ' of the adult’s. These organs are small and fill within minutes. Once they are full the blood comes back to the lung loaded, and it removes less from the alveolus.',
+      'The third is the blood itself. Halothane is about ' + part(1 - G.AGES.infant.bg.hal) + ' less soluble in a newborn’s blood than in an adult’s, so an infant’s blood carries less away. Sevoflurane’s coefficient is the same at every age, and with sevoflurane the ages lie close together: ' + pc(n.sA2i) + ' in the infant and ' + pc(n.sA2a) + ' in the adult at two minutes.',
+      'Pick an agent, and switch the chart between the alveolus and the brain.'
+    ];
+    W.g_rl = [
+      'Now meet a child of five with a cyanotic heart lesion. Forty per cent of the blood returning from the body crosses to the left side of the heart and never passes the lung. The lecture’s shunt scene showed what that does to oxygen. Follow the anaesthetic through the same picture. The blood that passes the alveolus leaves in balance with it, as before. The blood that bypasses the lung arrives on the arterial side exactly as it left the tissues.',
+      'Two minutes into a sevoflurane induction the alveolus is at ' + pc(n.rA2) + '. The bypassing blood is venous blood, at ' + pc(n.rv2) + '. The arterial blood is the mixture of the two streams: 60% of ' + pn(n.rA2) + ' plus 40% of ' + pn(n.rv2) + ', which is ' + pc(n.ra2) + '. The whole scene rests on that one sum.',
+      'On the chart, the two curves that ran together have come apart. The alveolar curve is what your end-tidal monitor reads. It now rises faster than it did without the shunt, because less blood is passing the lung to carry anaesthetic away. The arterial curve is what the brain receives, and it has fallen behind. The monitor reads ahead of the patient.',
+      'Here is the question that catches people out. Take the same 40% shunt and three agents. Which one loses the largest share of its arterial level?',
+      'Desflurane. Two minutes in, the shunt takes its arterial level from ' + pc(n.da0) + ' to ' + pc(n.da1) + ', and halothane’s from ' + pc(n.ha0) + ' to ' + pc(n.ha1) + '. With a soluble agent, less uptake lets the alveolar level rise, and that rise makes up part of the gap. An insoluble agent’s alveolar level is already close to inspired, so there is nothing to make up.',
+      'Count it in time. Without the shunt, desflurane brings the arterial blood to half the inspired level in ' + secs(n.dt0) + ' seconds, and with it in ' + secs(n.dt1) + ': three times as long. Sevoflurane goes from ' + secs(n.st0) + ' seconds to ' + secs(n.st1) + '. Halothane goes from about ' + Math.round(n.ht0) + ' minutes to about ' + Math.round(n.ht1) + ', a third longer. It has been measured as well. In six children with a right-to-left shunt, arterial halothane ran lower at every sample than it did once the shunt was closed.',
+      'Set the shunt and change the agent, and watch the gap between the two curves.'
+    ];
+    W.g_lr = [
+      'Turn the shunt round. In this child blood crosses from the left side of the heart to the right, so half of the blood entering the lung has just come from it and is going round a second time. The blood flow to the body is unchanged. What does this do to a gas induction?',
+      'Almost nothing. The recirculating blood left the lung in balance with the alveolus, so on its second pass it has no room for more. The blood arriving from the body is the same as before and takes up the same amount. In this model the curves do not move at all. It has been measured in children: 53 seconds to induction with a left-to-right shunt and 51 with a normal heart, 31 children in each group.',
+      'Open the shunt as far as you like. The blood flow through the lung climbs on the monitor and the curves stay where they are. The model keeps the blood flow to the body constant. If a large shunt reduces it, the rule for a low cardiac output applies.'
+    ];
+    W.g_case = [
+      'In New Delhi, 93 children had a sevoflurane induction timed: 31 with normal hearts, 31 with a left-to-right shunt and 31 with cyanotic heart disease, whose saturation averaged 71%. All breathed 8% sevoflurane. Induction was called when the eyelash reflex had gone and the depth-of-anaesthesia index had fallen below 60.',
+      'With a normal heart, induction took 51 seconds. About how long did the cyanotic children take?',
+      'About 100 seconds: 99 against 51, almost twice as long. The children with a left-to-right shunt took 53 seconds. One more finding belongs with this. While the cyanotic children were still awake, their end-tidal sevoflurane was the higher: 4.3% at 15 seconds, against 2.9% in the children with normal hearts.',
+      'Now run the model, with the same child of five on 8% sevoflurane. Call the brain level it reaches at 51 seconds asleep. In this app’s lung, a saturation of 71% on air needs about half the blood to bypass the lung, so give the model a 50% shunt. Its brain reaches the same level at ' + Math.round(n.cT) + ' seconds.',
+      'The model’s end-tidal curve runs higher in the shunted child, as the study found, and the measured values lie near its curves. So the model has the direction right, and about half of the delay. The other half it does not explain, which is a fair warning about what a teaching model is for.',
+      'Set the shunt and the dial, and read the time to sleep on the monitor. For a cyanotic child the practical points are two. Expect a gas induction to be slow, and expect the end-tidal figure to read higher than the blood.'
+    ];
+
+    /* the five questions: q, options, the right one, the answer's words, and the scene and step that shows it */
+    var QUIZ = [
+      { q: 'An adult breathes sevoflurane. Within a minute the alveolar level reaches about ' + pn(n.kneeS + 0.03) + '% of inspired, and from there it climbs slowly. What holds it back?',
+        o: ['The lung is still washing in', 'Blood removes it almost as fast as the breaths deliver it', 'The vaporiser cannot keep up', 'The brain is already full'], a: 1,
+        x: 'The breaths deliver ' + f1(AD.va) + ' litres of gas a minute and the blood clears ' + f1(n.out) + ', so the alveolus settles near ' + f1(AD.va) + ' ÷ (' + f1(AD.va) + ' + ' + f1(n.out) + '), or ' + pc(n.kneeS) + '. It climbs from there only as the tissues fill and the returning blood removes less.', see: ['g_sol', 3] },
+      { q: 'Nitrous oxide is slightly more soluble in blood than desflurane. Given at 70%, its alveolar level still rises faster. Why?',
+        o: ['It is a lighter molecule', 'The blood takes up so much of it that more of the mixture is drawn into the lung', 'It does not enter the tissues', 'The flowmeter delivers it faster'], a: 1,
+        x: 'The blood removes about ' + Math.round(n.up1 * 10) * 100 + ' mL in the first minute, the lung keeps its volume, and the gas that fills the space is 70% nitrous oxide. A trace of nitrous oxide rises no faster than desflurane.', see: ['g_n2o', 2] },
+      { q: 'A patient in shock has half the normal cardiac output. Ventilation and the dial are unchanged. What does the alveolar level of sevoflurane do?',
+        o: ['It rises faster', 'It rises more slowly', 'It does not change'], a: 0,
+        x: 'Half the blood removes half as much, so the alveolus reaches ' + pc(n.A2coH) + ' at two minutes where a normal output gives ' + pc(n.A2) + '. The brain keeps its own blood flow, so it follows.', see: ['g_vq', 1] },
+      { q: 'An infant’s lung is washed through with anaesthetic more quickly than an adult’s. For each litre of FRC, the infant has',
+        o: ['more than twice the alveolar ventilation', 'half the cardiac output', 'a smaller brain', 'more fat'], a: 0,
+        x: 'The infant moves ' + f1(n.vfI) + ' litres of alveolar gas a minute for each litre of FRC and the adult ' + f1(n.vfA) + '. The infant also sends more of its blood to small organs that fill quickly, and its blood dissolves less halothane.', see: ['g_kids', 2] },
+      { q: 'A child has a 40% right-to-left shunt. Compared with a child with a normal heart, which agent’s arterial level is held back the most?',
+        o: ['Desflurane', 'Isoflurane', 'Halothane', 'All are held back equally'], a: 0,
+        x: 'With a soluble agent, less uptake lets the alveolar level rise, and that rise makes up part of the gap. An insoluble agent’s alveolar level is already close to inspired, so there is nothing to make up. In every case the end-tidal figure reads higher than the arterial blood.', see: ['g_rl', 4] }
+    ];
+    W.g_quiz = []; QUIZ.forEach(function (Q) { W.g_quiz.push(Q.q, Q.x); }); W.g_quiz.push('score');
+    W.g_refs = ['These are the sources for this chapter. Every number in the model comes from one of them.'];
+
+    var k; for (k in LEN) if (!W[k] || W[k].length !== LEN[k]) throw new Error('steps of ' + k + ' do not match');
+    return { words: W, n: n, quiz: QUIZ };
+  }
+
+  /* what the app needs when it starts: the steps of each scene, the answers on offer, and the rest on first use */
+  function open(G) {
+    var full = null, B = { len: LEN, dose: DOSE, kase: CASE, shunt: SH, f1: f1, nq: 5 };
+    function all() { return full || (full = build(G)); }
+    function brain2(age) { return G.at(G.run({ age: age, agent: 'hal', fi: DOSE.hal, min: 2, every: 1 }), 'b', 2); }   // the one answer that is a figure of the model
+    var ba = brain2('adult'), bi = brain2('infant');
+    B.pred = {
+      g_race: { at: 2, o: ['On the alveolar curve', 'A little below it', 'At half its height', 'A minute behind it'], a: 0 },
+      g_sol: { at: 1, o: ['Halothane', 'Desflurane', 'No difference'], a: 1 },
+      g_n2o: { at: 0, o: ['Yes, a little more slowly', 'No, it rises faster', 'The two match'], a: 1 },
+      g_vq: { at: 0, o: ['It rises faster', 'It rises more slowly', 'It does not change'], a: 1 },
+      g_kids: { at: 0, o: ['About ' + Math.round(pn(ba) / 2) + '%', 'About ' + pc(ba), 'About ' + pc(bi), 'About 50%'], a: 2 },
+      g_rl: { at: 3, o: ['Desflurane, the least soluble', 'Sevoflurane', 'Halothane, the most soluble', 'All lose the same'], a: 0 },
+      g_lr: { at: 0, o: ['Speeds it up', 'Slows it down', 'Almost nothing'], a: 2 },
+      g_case: { at: 1, o: ['50 seconds', '75 seconds', '100 seconds', '3 minutes'], a: 2 }
+    };
+    B.steps = function (id) {                    // the words of a scene, each read from the full set when it is first shown
+      var a = new Array(LEN[id]), i;
+      for (i = 0; i < a.length; i++) (function (i) { Object.defineProperty(a, i, { enumerable: true, get: function () { return all().words[id][i]; } }); })(i);
+      return a;
+    };
+    Object.defineProperty(B, 'n', { get: function () { return all().n; } });
+    Object.defineProperty(B, 'quiz', { get: function () { return all().quiz; } });
+    Object.defineProperty(B, 'words', { get: function () { return all().words; } });
+    Object.defineProperty(CASE, 'asleep', { configurable: true, get: function () { return all().n.asleep; } });
+    return B;
+  }
+  root.GASWORDS = { build: open };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>/* Sources for the chapter "How anaesthetic gases get into the blood". t: the citation as shown; u: where it opens;
+   f: 1 where that link is the free full text (PubMed Central), 0 where it is the publisher's or PubMed's page. */
+window.GASNOTE = 'This chapter runs on a model built for understanding. It is not a way to set a vaporiser, to judge the depth of anaesthesia or to predict an induction in a patient.';
+window.GASREFS = [
+  { t: 'Eger. Anesthetic Uptake and Action. Williams &amp; Wilkins, 1974' },
+  { t: 'Mapleson. J Appl Physiol 1963;18:197', u: 'https://doi.org/10.1152/jappl.1963.18.1.197', f: 0 },
+  { t: 'Mapleson. Br J Anaesth 1973;45:319', u: 'https://doi.org/10.1093/bja/45.4.319', f: 0 },
+  { t: 'Forman, Ishizawa. Inhaled anesthetic uptake, distribution, metabolism, and toxicity. In: Miller’s Anesthesia, 9th ed, 2019, pages 509 to 539' },
+  { t: 'Stoelting, Flood, Rathmell, Shafer. Stoelting’s Handbook of Pharmacology and Physiology in Anesthetic Practice, 3rd ed, 2015', u: 'https://shop.lww.com/p/9781605475493', f: 0 },
+  { t: 'Anderson, Lerman, Coté. Pharmacokinetics and pharmacology of drugs used in children. In: A Practice of Anesthesia for Infants and Children, 6th ed, 2019', u: 'https://shop.elsevier.com/books/a-practice-of-anesthesia-for-infants-and-children/cote/978-0-323-42974-0', f: 0 },
+  { t: 'Yasuda, Targ, Eger. Anesth Analg 1989;69:370', u: 'https://pubmed.ncbi.nlm.nih.gov/2774233/', f: 0 },
+  { t: 'Eger. Anesth Analg 1987;66:971', u: 'https://pubmed.ncbi.nlm.nih.gov/3631593/', f: 0 },
+  { t: 'Strum, Eger. Anesth Analg 1987;66:654', u: 'https://pubmed.ncbi.nlm.nih.gov/3605675/', f: 0 },
+  { t: 'Lerman et al. Anesthesiology 1984;61:139', u: 'https://doi.org/10.1097/00000542-198408000-00005', f: 0 },
+  { t: 'Lerman et al. Anesthesiology 1986;65:307', u: 'https://pubmed.ncbi.nlm.nih.gov/3752575/', f: 0 },
+  { t: 'Malviya, Lerman. Anesthesiology 1990;72:793', u: 'https://doi.org/10.1097/00000542-199005000-00003', f: 0 },
+  { t: 'Björkman. Br J Clin Pharmacol 2005;59:691', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1884855/', f: 1 },
+  { t: 'Lindahl. Br J Anaesth 1989;62:70', u: 'https://doi.org/10.1093/bja/62.1.70', f: 0 },
+  { t: 'von Ungern-Sternberg et al. Anesthesiology 2006;105:670', u: 'https://doi.org/10.1097/00000542-200610000-00010', f: 0 },
+  { t: 'Yasuda et al. Anesthesiology 1991;74:489', u: 'https://doi.org/10.1097/00000542-199103000-00017', f: 0 },
+  { t: 'Yasuda et al. Anesth Analg 1991;72:316', u: 'https://doi.org/10.1213/00000539-199103000-00007', f: 0 },
+  { t: 'Severinghaus. J Clin Invest 1954;33:1183', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1072529/', f: 1 },
+  { t: 'Brandom, Brandom, Cook. Anesth Analg 1983;62:404', u: 'https://pubmed.ncbi.nlm.nih.gov/6829943/', f: 0 },
+  { t: 'Gallagher, Black. Anaesthesia 1985;40:1073', u: 'https://doi.org/10.1111/j.1365-2044.1985.tb10604.x', f: 0 },
+  { t: 'Epstein et al. Anesthesiology 1964;25:364', u: 'https://doi.org/10.1097/00000542-196405000-00015', f: 0 },
+  { t: 'Stoelting, Eger. Anesthesiology 1969;30:273', u: 'https://doi.org/10.1097/00000542-196903000-00007', f: 0 },
+  { t: 'Korman, Mapleson. Br J Anaesth 1997;78:618', u: 'https://doi.org/10.1093/bja/78.5.618', f: 0 },
+  { t: 'Taheri, Eger. Anesth Analg 1999;89:774', u: 'https://doi.org/10.1097/00000539-199909000-00047', f: 0 },
+  { t: 'Eger, Severinghaus. Anesthesiology 1964;25:620', u: 'https://doi.org/10.1097/00000542-196409000-00007', f: 0 },
+  { t: 'Stoelting, Longnecker. Anesthesiology 1972;36:352', u: 'https://doi.org/10.1097/00000542-197204000-00009', f: 0 },
+  { t: 'Tanner et al. Anesth Analg 1985;64:101', u: 'https://pubmed.ncbi.nlm.nih.gov/3970355/', f: 0 },
+  { t: 'Huntington et al. Anesth Analg 1999;88:759', u: 'https://doi.org/10.1097/00000539-199904000-00014', f: 0 },
+  { t: 'Hasija et al. Ann Card Anaesth 2016;19:468', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4971975/', f: 1 }
+];
+</script>
+<script>/* The chapter "How anaesthetic gases get into the blood" for "Air meets blood".
+   Eleven scenes that follow the lecture's 34 and run in the same shell: picture, monitor strip, words, controls.
+   One practise screen, the anaesthetic gas lab, joins the lecture's five at the end of the Practise list.
+   The model is uptake.js (window.GAS); the words and every figure in them come from words.js (window.GASWORDS).
+   Pictures are drawn for any box, phone first, with the lecture's kit (window.KIT): a chart of levels against time,
+   the circulation with the anaesthetic's level at each point, and plain bars for measured values.
+   Colour means the same place throughout: blue the alveolus, red arterial blood, amber the brain. */
+(function () {
+  'use strict';
+  var D = window.DECK, K = window.KIT, APP = window.APP, G = window.GAS, B = window.GASWORDS.build(G);
+  var C = K.C, ct = K.ct, clamp = K.clamp, lerp = K.lerp, ease = K.ease, SC = D.SC, DOSE = B.dose, CASE = B.kase;   // B.n, B.words and B.quiz are worked out on first use
+  var COL = { A: '#2A86AE', a: '#D41F2C', b: '#D18F00', grid: 'rgba(27,35,32,.12)', dim: 'rgba(27,35,32,.5)', tis: 'rgba(27,35,32,.62)' };
+  var BAND = { A: '#7BD3F0', a: '#FF9A90', b: '#FFCB66' };          // the same three places on the black band
+  var NAME = { n2o: 'Nitrous oxide', des: 'Desflurane', sevo: 'Sevoflurane', iso: 'Isoflurane', hal: 'Halothane' };
+  var AGENTS = ['n2o', 'des', 'sevo', 'iso', 'hal'], AGE = { infant: 'Infant', child: 'Child', adult: 'Adult' };
+  var XX = null, HIT = [], QC = /[?&]qc=1/.test(location.search), TAU = 6.2832, cv0 = document.getElementById('cv');
+  var SRC = 'A teaching model of anaesthetic uptake after Eger and Mapleson: the lung, the brain, the other vessel-rich organs, muscle and fat. It is not a guide to dosing.';
+
+  /* ---------- the model, run once for each setting and kept ---------- */
+  var cache = {}, order = [];
+  function run(o) {
+    var a = o.agent || 'sevo', p = { age: o.age || 'adult', agent: a, fi: o.fi === undefined ? DOSE[a] : o.fi, n2o: o.n2o || 0, rl: o.rl || 0, lr: o.lr || 0, min: 30, every: 1 };
+    if (o.va !== undefined) p.va = o.va; if (o.co !== undefined) p.co = o.co; if (o.frc !== undefined) p.frc = o.frc;
+    var k = JSON.stringify(p), r = cache[k];
+    if (!r) { r = cache[k] = G.run(p); order.push(k); if (order.length > 60) delete cache[order.shift()]; }
+    return r;
+  }
+  function q(x, st) { return Math.round(x / st) * st; }
+  function copyOf(o) { var r = {}, k; for (k in o) r[k] = o[k]; return r; }
+  function pct(x) { return Math.round(x * 100) + '%'; }
+  function pv(x) { return Math.round(x * 100) + '<small>%</small>'; }
+  var f1 = B.f1;
+  function lpm(x) { return f1(x) + '<small>L/min</small>'; }
+  function clock(t) { var s = Math.round(t * 60); return Math.floor(s / 60) + ':' + (s % 60 < 10 ? '0' : '') + (s % 60); }
+  function fsOf(W) { return clamp(Math.round(W / 30 * 2) / 2, 13.5, 19); }
+  function rr(g, x, y, w, h, r) { g.beginPath(); if (g.roundRect) g.roundRect(x, y, w, h, r); else g.rect(x, y, w, h); }
+  function seg(g, x0, y0, x1, y1, col, w, dash) { g.save(); g.strokeStyle = col; g.lineWidth = w; g.lineCap = 'butt'; if (dash) g.setLineDash(dash); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.restore(); }
+  function sm(S, key, v, e, rate) { if (S[key] === undefined || e.qc) S[key] = v; else { S[key] += (v - S[key]) * Math.min(1, e.dt * (rate || 6)); if (Math.abs(v - S[key]) < 1e-3) S[key] = v; } return S[key]; }
+
+  /* ---------- a chart of levels against time ----------
+     b0 {x, y, w, h}: the whole chart, labels included.
+     o {fs, xmax (minutes), xsec, ytop, yt, yfmt, ytitle, title, noY, mr, curves, cursor, clockFmt, hline, vmarks, marks, legend, knees}
+     curve {s (samples), dt (minutes a sample), mul, col, w, dash, label, sub, dot, alpha, upto} */
+  function cur(R, key, o) {
+    var c = { s: key === 'N' ? R.N.A : R[key], dt: R.every, mul: 1, col: COL[key] || COL.A, w: 2.6 }, k;
+    if (o) for (k in o) c[k] = o[k];
+    return c;
+  }
+  function valAt(c, t) { var x = t / c.dt, i = Math.floor(x), S = c.s, N = S.length - 1; if (i >= N) return S[N] * c.mul; if (i < 0) return S[0] * c.mul; return (S[i] + (S[i + 1] - S[i]) * (x - i)) * c.mul; }
+  function xTicks(xmax, sec, w) { var st = sec ? (w < 190 || xmax > 2.6 ? 1 : 0.5) : xmax <= 12.5 ? (w < 190 ? 5 : 2) : xmax <= 21 ? 5 : 10, a = [], v; for (v = 0; v <= xmax + 1e-6; v += st) a.push(v); return a; }
+  function chart(b0, o) {
+    var g = K.ctx(), fs = o.fs, sh = K.shapes(), i, yf = o.yfmt || function (v) { return Math.round(v * 100) + (v === 1 ? '%' : ''); }, yt = o.yt || [0, 0.25, 0.5, 0.75, 1], ytop = o.ytop || 1.04;
+    var ml = o.noY ? 8 : Math.ceil(K.measure(yf(yt[yt.length - 1]), fs)) + 8, lw = 0;
+    o.curves.forEach(function (c) { if (c.label) lw = Math.max(lw, K.measure(c.label, fs, !c.thin)); });
+    var mr = o.mr !== undefined ? o.mr : lw ? Math.ceil(lw) + 11 : Math.ceil(fs * 2.3), mt = (o.ytitle || o.title) ? Math.round(fs * 1.55) : 6, mb = Math.round(fs * 1.9);
+    var bx = { x: b0.x + ml, y: b0.y + mt, w: Math.max(40, b0.w - ml - mr), h: Math.max(40, b0.h - mt - mb) };
+    function X(v) { return bx.x + bx.w * v / o.xmax; }
+    function Y(v) { return bx.y + bx.h - bx.h * v / ytop; }
+    if (o.title) ct(o.title, bx.x, b0.y + fs, fs, { b: 1 }); else if (o.ytitle) ct(o.ytitle, b0.x, b0.y + fs, fs, {});
+    /* grid, axes and tick labels */
+    var xt = xTicks(o.xmax, o.xsec, bx.w), pill = null;
+    if (o.cursor !== undefined && o.cursor !== null) {
+      var ctx_t = clamp(o.cursor, 0, o.xmax), ptx = o.xsec ? Math.round(ctx_t * 60) + ' s' : clock(ctx_t), pw = K.measure(ptx, fs, 1) + 14;
+      pill = { t: ctx_t, s: ptx, w: pw, x: clamp(X(ctx_t) - pw / 2, b0.x, b0.x + b0.w - pw) };
+    }
+    if (sh) {
+      for (i = 0; i < yt.length; i++) if (yt[i] > 0 && !(o.ref !== false && yt[i] === 1 && !o.yfmt)) seg(g, bx.x, Y(yt[i]), bx.x + bx.w, Y(yt[i]), COL.grid, 1);
+      for (i = 1; i < xt.length; i++) seg(g, X(xt[i]), bx.y, X(xt[i]), bx.y + bx.h, COL.grid, 1);
+      if (o.ref !== false && !o.yfmt) seg(g, bx.x, Y(1), bx.x + bx.w, Y(1), 'rgba(27,35,32,.55)', 1.5, [6, 5]);
+      seg(g, bx.x, bx.y + bx.h, bx.x + bx.w, bx.y + bx.h, C.ink, 1.5); seg(g, bx.x, bx.y, bx.x, bx.y + bx.h + 0.75, C.ink, 1.5);
+    }
+    if (!o.noY) for (i = 0; i < yt.length; i++) ct(yf(yt[i]), bx.x - 7, Y(yt[i]) + fs * 0.35, fs, { al: 'r', col: C.mute });
+    var ty = bx.y + bx.h + fs * 1.28, unit = o.xsec ? ' s' : ' min';
+    for (i = 0; i < xt.length; i++) {
+      var last = i === xt.length - 1, num = String(o.xsec ? Math.round(xt[i] * 60) : xt[i]), s = last ? num + unit : num, w = K.measure(s, fs), wn = K.measure(num, fs);
+      var x0 = Math.min(X(xt[i]) - wn / 2, b0.x + b0.w - w);
+      if (pill && x0 < pill.x + pill.w + 5 && x0 + w > pill.x - 5) continue;      // the time under the cursor takes this label's place
+      if (last && X(xt[i]) < bx.x + bx.w - 30 && xt.length > 1) s = num;
+      ct(s, x0, ty, fs, { col: C.mute });
+    }
+    /* curves */
+    if (sh) {
+      g.save(); g.beginPath(); g.rect(bx.x - 1, bx.y - 4, bx.w + 3, bx.h + 5); g.clip(); g.lineJoin = 'round'; g.lineCap = 'round';
+      o.curves.forEach(function (c) {
+        var end = Math.min(o.xmax, c.upto === undefined ? o.xmax : c.upto * o.xmax), N = Math.min(c.s.length - 1, Math.ceil(end / c.dt)), step = Math.max(1, Math.floor(o.xmax / c.dt / (bx.w * 2))), j;
+        if (N < 1) return;
+        g.globalAlpha = c.alpha === undefined ? 1 : c.alpha; g.strokeStyle = c.col; g.lineWidth = c.w; g.setLineDash(c.dash || []); g.beginPath(); g.moveTo(X(0), Y(c.s[0] * c.mul));
+        for (j = 1; j < N; j += (j < 90 ? 1 : step)) g.lineTo(X(j * c.dt), Y(c.s[j] * c.mul));
+        g.lineTo(X(end), Y(valAt(c, end))); g.stroke();
+      });
+      g.restore(); g.globalAlpha = 1;
+    }
+    /* a level line with its name, and marks where curves cross it */
+    if (o.hline) {
+      var hw = K.measure(o.hline.label, fs, 1), hy = Y(o.hline.y) + fs * 1.12;
+      if (sh) { seg(g, bx.x, Y(o.hline.y), bx.x + bx.w, Y(o.hline.y), C.ink, 1.25, [2, 4]); g.fillStyle = 'rgba(237,241,235,.92)'; g.fillRect(bx.x + bx.w - hw - 10, hy - fs * 0.86, hw + 8, fs * 1.16); }
+      ct(o.hline.label, bx.x + bx.w - 6, hy, fs, { al: 'r', b: 1 });
+    }
+    (o.vmarks || []).forEach(function (m) {
+      if (sh) { seg(g, X(m.t), Y(m.y), X(m.t), bx.y + bx.h, C.ink, 1.25, [2, 3]); g.fillStyle = C.hi; g.strokeStyle = C.ink; g.lineWidth = 1.5; g.beginPath(); g.arc(X(m.t), Y(m.y), 5, 0, TAU); g.fill(); g.stroke(); }
+      if (m.label) ct(m.label, X(m.t) + (m.al === 'r' ? -7 : 7), bx.y + bx.h - 7, fs, { b: 1, al: m.al === 'r' ? 'r' : 'l' });
+    });
+    /* knees: where delivery and removal balance, marked on the axis */
+    (o.knees || []).forEach(function (kn) {
+      if (sh) { g.save(); g.globalAlpha = kn.alpha === undefined ? 1 : kn.alpha; seg(g, bx.x, Y(kn.y), bx.x + (kn.len || 0.16) * bx.w, Y(kn.y), C.hi, 5); seg(g, bx.x, Y(kn.y), bx.x + (kn.len || 0.16) * bx.w, Y(kn.y), C.ink, 1.25); g.restore(); }
+      if (kn.label) ct(kn.label, bx.x + (kn.len || 0.16) * bx.w + 6, Y(kn.y) + fs * (kn.below ? 1.05 : 0.35), fs, { b: 1 });
+    });
+    /* measured points */
+    (o.marks || []).forEach(function (m) {
+      if (!sh) return;
+      g.beginPath(); g.arc(X(m.t), Y(m.y), m.r || 5, 0, TAU); g.fillStyle = m.fill || C.paper; g.fill(); g.lineWidth = 2; g.strokeStyle = C.ink; g.stroke();
+    });
+    /* the cursor: a line, a dot on each curve that asks for one, and the time on the axis */
+    if (pill) {
+      var cx = X(pill.t);
+      if (sh) {
+        seg(g, cx, bx.y - 2, cx, bx.y + bx.h, 'rgba(27,35,32,.55)', 1.25);
+        o.curves.forEach(function (c) { if (!c.dot || (c.upto !== undefined && c.upto * o.xmax < pill.t)) return; var y = Y(valAt(c, pill.t)); g.beginPath(); g.arc(cx, y, 5.5, 0, TAU); g.fillStyle = C.paper; g.fill(); g.beginPath(); g.arc(cx, y, 4, 0, TAU); g.fillStyle = c.col; g.fill(); g.lineWidth = 1.5; g.strokeStyle = C.ink; g.stroke(); });
+        g.fillStyle = C.hi; g.strokeStyle = C.ink; g.lineWidth = 1.5; rr(g, pill.x, ty - fs * 0.98, pill.w, fs * 1.42, fs * 0.71); g.fill(); g.stroke();
+      }
+      ct(pill.s, pill.x + 7, ty, fs, { b: 1, inside: { x: pill.x + pill.w / 2, y: ty, R: pill.w } });
+      if (o.scrub !== false) HIT.push({ x0: bx.x, x1: bx.x + bx.w, xmax: o.xmax, y0: b0.y, y1: b0.y + b0.h, lo: o.lo || 0 });
+    }
+    /* names at the right-hand end of the curves, kept apart */
+    var labs = [];
+    o.curves.forEach(function (c) { if (c.label) labs.push({ c: c, y: clamp(Y(valAt(c, c.labelAt === undefined ? o.xmax : c.labelAt)), bx.y, bx.y + bx.h), t: 0 }); });
+    labs.sort(function (a, b) { return a.y - b.y; });
+    var gap = fs * 1.14, k2;
+    labs.forEach(function (l, j) { l.t = j ? Math.max(l.y, labs[j - 1].t + gap) : Math.max(l.y, bx.y + fs * 0.2); });
+    for (k2 = labs.length - 1; k2 >= 0; k2--) { var mx = k2 === labs.length - 1 ? bx.y + bx.h - 2 : labs[k2 + 1].t - gap; if (labs[k2].t > mx) labs[k2].t = mx; }
+    labs.forEach(function (l) {
+      var lx = bx.x + bx.w + 8;
+      if (sh && Math.abs(l.t - l.y) > 3) seg(g, bx.x + bx.w + 1, l.y, lx - 2, l.t, 'rgba(27,35,32,.45)', 1);
+      ct(l.c.label, lx, l.t + fs * 0.35, fs, { b: !l.c.thin, col: l.c.thin ? C.mute : C.ink });
+    });
+    /* a key for line styles, in the empty corner under the curves */
+    if (o.legend && o.legend.length) {
+      var lh = fs * 1.3, wl = 0, L = o.legend, top = o.legendTop;
+      L.forEach(function (e) { wl = Math.max(wl, K.measure(e.label, fs)); });
+      var lx0 = bx.x + bx.w - wl - 40, ly0 = top ? bx.y + 8 : bx.y + bx.h - 8 - lh * L.length;
+      if (o.legendLeft) lx0 = bx.x + 10;
+      if (sh) { g.fillStyle = 'rgba(237,241,235,.9)'; g.fillRect(lx0 - 6, ly0 - 2, wl + 44, lh * L.length + 4); }
+      L.forEach(function (e, j) {
+        var yy = ly0 + lh * j + lh * 0.5;
+        if (sh) { if (e.mark) { g.beginPath(); g.arc(lx0 + 12, yy, 5, 0, TAU); g.fillStyle = e.fill || C.paper; g.fill(); g.lineWidth = 2; g.strokeStyle = C.ink; g.stroke(); } else seg(g, lx0, yy, lx0 + 24, yy, e.col, e.w || 2.6, e.dash); }
+        ct(e.label, lx0 + 32, yy + fs * 0.35, fs, {});
+      });
+    }
+    return { bx: bx, X: X, Y: Y };
+  }
+
+  /* ---------- the balance above a chart: what the breaths deliver against what the blood removes ---------- */
+  function strip(b, o) {
+    var g = K.ctx(), fs = o.fs, f = o.inn / (o.inn + o.out), bh = Math.round(fs * 0.9), y = b.y + fs * 1.25, xd = b.x + b.w * f;
+    ct('breaths deliver ' + f1(o.inn), b.x, b.y + fs * 0.9, fs, {}); ct('blood removes ' + f1(o.out) + ' L/min', b.x + b.w, b.y + fs * 0.9, fs, { al: 'r' });
+    if (K.shapes()) {
+      g.lineWidth = 1.5; g.strokeStyle = C.ink;
+      g.fillStyle = C.air; rr(g, b.x, y, b.w, bh, 4); g.fill();
+      g.save(); rr(g, b.x, y, b.w, bh, 4); g.clip(); g.fillStyle = COL.a; g.fillRect(xd, y, b.x + b.w - xd, bh); g.restore();
+      rr(g, b.x, y, b.w, bh, 4); g.stroke(); seg(g, xd, y - 3, xd, y + bh + 3, C.ink, 2);
+    }
+    var s = 'balance at ' + pct(f), w = K.measure(s, fs, 1);
+    ct(s, clamp(xd - w / 2, b.x, b.x + b.w - w), y + bh + fs * 1.1, fs, { b: 1 });
+    return fs * 1.25 + bh + fs * 1.45;
+  }
+
+  /* ---------- the circulation, with the anaesthetic's level at each point ----------
+     st {A, a, b, v, rl, lr, bs (the brain's share of the flow)}; o {fs, lane: 'rl' | 'lr' | '', nums, lung, byp} */
+  function circuit(b, st, o, e) {
+    var g = K.ctx(), S = e.S, fs = o.fs, sh = K.shapes(), k = clamp(Math.min(b.w / 420, b.h / 340), 0.5, 1.7), i;
+    var tw = 22 * k, twB = 13 * k, ink = Math.max(1.5, 2.2 * k), R = clamp(31 * k, 17, 62), stem = Math.max(13 * k, fs * 1.45), lane = o.lane || '';
+    var xL = b.x + Math.max(b.w * 0.2, K.measure('venous', fs) + tw / 2 + 16), xR = b.x + b.w - Math.max(b.w * 0.2, K.measure('arterial', fs) + tw / 2 + 16), ax = (xL + xR) / 2;
+    var yLung = b.y + 4 + stem + 2 * R + 3 * k + tw / 2, yBody = b.y + b.h - fs * 1.45 - tw / 2 - ink, span = yBody - yLung;
+    var yShunt = yLung + span * 0.36, yBrain = lane ? yLung + span * 0.7 : yLung + span * 0.54, rad = 15 * k, Rb = clamp(21 * k, 16, 44);
+    var rl = lane === 'rl' ? st.rl : 0, lr = lane === 'lr' ? st.lr : 0, bs = st.bs, yJ = lane ? yShunt : yBrain;
+    var twS = lane ? twB + (tw - twB) * clamp((rl || lr) / 0.6, 0.25, 1) : 0;
+    /* tubes: ink first, then the wall colour, so the joints are clean */
+    function tubes(dark) {
+      g.lineJoin = 'round'; g.lineCap = 'butt'; g.strokeStyle = dark ? C.ink : C.tube;
+      g.lineWidth = tw + (dark ? 2 * ink : 0);
+      g.beginPath(); g.moveTo(xL, yBody - rad); g.lineTo(xL, yLung + rad); g.arcTo(xL, yLung, xL + rad, yLung, rad); g.lineTo(xR - rad, yLung); g.arcTo(xR, yLung, xR, yLung + rad, rad); g.lineTo(xR, yBody - rad); g.arcTo(xR, yBody, xR - rad, yBody, rad); g.lineTo(xL + rad, yBody); g.arcTo(xL, yBody, xL, yBody - rad, rad); g.closePath(); g.stroke();
+      g.lineWidth = twB + (dark ? 2 * ink : 0); g.beginPath(); g.moveTo(xL, yBrain); g.lineTo(xR, yBrain); g.stroke();
+      if (lane) { g.lineWidth = twS + (dark ? 2 * ink : 0); g.beginPath(); g.moveTo(xL, yShunt); g.lineTo(xR, yShunt); g.stroke(); }
+    }
+    if (sh) { tubes(true); tubes(false); }
+    /* blood cells, coloured by their oxygen as in the lecture */
+    var Sc = 0.985, Sa = clamp(Sc - 0.25 * rl / Math.max(0.05, 1 - rl), 0.5, Sc), Sv = Sa - 0.25, Spa = lr ? (1 - lr) * Sv + lr * Sc : Sv;
+    var cr = Math.max(2.4, 3.3 * k), sp = Math.max(9, 10.5 * k), zone = R * 0.8, P = S.cir;
+    if (!P || P.key !== [b.x, b.y, b.w, b.h, lane].join()) {
+      P = S.cir = { key: [b.x, b.y, b.w, b.h, lane].join(), ph: [0, 0, 0, 0, 0, 0] };
+      P.lung = K.mkPath([[xL, yJ], [xL, yLung], [xR, yLung], [xR, yJ]], rad);
+      P.body = K.mkPath([[xR, yBrain], [xR, yBody], [xL, yBody], [xL, yBrain]], rad);
+      P.brain = K.mkPath([[xR, yBrain], [xL, yBrain]], 0);
+      P.midL = lane ? K.mkPath([[xL, yBrain], [xL, yShunt]], 0) : null; P.midR = lane ? K.mkPath([[xR, yShunt], [xR, yBrain]], 0) : null;
+      P.shunt = lane === 'rl' ? K.mkPath([[xL, yShunt], [xR, yShunt]], 0) : lane === 'lr' ? K.mkPath([[xR, yShunt], [xL, yShunt]], 0) : null;
+    }
+    function cells(path, idx, flow, colAt) {
+      if (!path || !sh) return;
+      var speed = Math.max(26, 44 * k) * clamp(flow, 0, 2.2), cnt = Math.floor(path.L / sp) + 1, j;
+      P.ph[idx] = e.qc ? sp * 0.5 : (P.ph[idx] + speed * e.dt) % sp;
+      var al = clamp(flow / 0.08, 0, 1);
+      for (j = 0; j < cnt; j++) { var s = j * sp + P.ph[idx]; if (s > path.L) continue; var pt = K.at(path, s); g.fillStyle = K.rgb(K.bloodRGB(colAt(pt[0], pt[1], s / path.L)), al); g.beginPath(); g.arc(pt[0], pt[1], cr, 0, TAU); g.fill(); }
+    }
+    var qp = (1 - rl) / (1 - lr);
+    cells(P.lung, 0, qp, function (x, y) { if (Math.abs(y - yLung) > 2) return x < ax ? Spa : Sc; return x < ax - zone ? Spa : x > ax + zone ? Sc : lerp(Spa, Sc, ease((x - ax + zone) / (2 * zone))); });
+    cells(P.shunt, 1, lane === 'rl' ? rl : lr / (1 - lr), function () { return lane === 'rl' ? Sv : Sc; });
+    cells(P.midL, 2, 1, function () { return Sv; }); cells(P.midR, 3, 1, function () { return Sa; });
+    cells(P.brain, 4, bs * 2.2, function (x) { return x > ax + Rb ? Sa : x < ax - Rb ? Sv : lerp(Sa, Sv, ease((ax + Rb - x) / (2 * Rb))); });
+    cells(P.body, 5, 1 - bs, function (x, y) { if (Math.abs(y - yBody) > 2) return x > ax ? Sa : Sv; return x > ax + zone ? Sa : x < ax - zone ? Sv : lerp(Sa, Sv, ease((ax + zone - x) / (2 * zone))); });
+    /* the alveolus: a flask that fills towards the inspired level */
+    var ay = yLung - tw / 2 - 3 * k - R, top = ay - R - stem, sw = R * 0.5, lw = Math.max(1.8, 2.6 * k);
+    if (sh) {
+      var th = Math.asin(clamp(sw / 2 / R, 0, 1));
+      g.fillStyle = '#EEF3F1'; g.beginPath(); g.rect(ax - sw / 2, top, sw, ay - top); g.fill(); g.beginPath(); g.arc(ax, ay, R, 0, TAU); g.fill();
+      g.save(); g.beginPath(); g.arc(ax, ay, R - lw / 2, 0, TAU); g.clip(); g.fillStyle = 'rgba(42,134,174,.42)'; g.fillRect(ax - R, ay + R - 2 * R * clamp(st.A, 0, 1), 2 * R, 2 * R); g.restore();
+      g.lineJoin = 'round'; g.lineWidth = lw; g.strokeStyle = C.ink;
+      g.beginPath(); g.moveTo(ax - sw / 2, ay - R * 0.9); g.lineTo(ax - sw / 2, top); g.moveTo(ax + sw / 2, top); g.lineTo(ax + sw / 2, ay - R * 0.9); g.stroke();
+      g.beginPath(); g.arc(ax, ay, R, -1.5708 + th, 4.7124 - th); g.stroke();
+      var dph = e.qc ? 0.3 : (e.t * 0.25) % 1;
+      for (i = 0; i < 3; i++) { var yy = top + 3 * k + ((i / 3 + dph) % 1) * (ay - R * 0.55 - top); g.fillStyle = 'rgba(47,134,168,.6)'; g.beginPath(); g.arc(ax + (i % 2 ? 1 : -1) * sw * 0.16, yy, Math.min(2.6 * Math.max(k, 0.8), sw * 0.17), 0, TAU); g.fill(); }
+      /* the brain, a bead on its own thin branch */
+      g.fillStyle = C.tube; g.beginPath(); g.arc(ax, yBrain, Rb, 0, TAU); g.fill();
+      g.save(); g.beginPath(); g.arc(ax, yBrain, Rb - lw / 2, 0, TAU); g.clip(); g.fillStyle = 'rgba(209,143,0,.5)'; g.fillRect(ax - Rb, yBrain + Rb - 2 * Rb * clamp(st.b, 0, 1), 2 * Rb, 2 * Rb); g.restore();
+      g.lineWidth = lw; g.strokeStyle = C.ink; g.beginPath(); g.arc(ax, yBrain, Rb, 0, TAU); g.stroke();
+    }
+    var big = clamp(Math.round(R * 0.6), 13, 34), bb = clamp(Math.round(Rb * 0.74), 13, 28), nums = o.nums !== false;
+    if (nums) { ct(pct(st.A), ax, ay + big * 0.36, big, { b: 1, al: 'c', inside: { x: ax, y: ay, R: R } }); ct(pct(st.b), ax, yBrain + bb * 0.36, bb, { b: 1, al: 'c', inside: { x: ax, y: yBrain, R: Rb } }); }
+    /* names */
+    var xl = xL - tw / 2 - ink - 7, xr = xR + tw / 2 + ink + 7, ym = lane ? (yShunt + yBrain) / 2 : (yLung + yBrain) / 2, lh = fs * 1.16;
+    var wi = ct('inspired', ax + sw / 2 + 8, top + fs * 0.9, fs, { col: C.mute }); if (nums) ct('100%', ax + sw / 2 + 8 + wi + fs * 0.3, top + fs * 0.9, fs, { b: 1 });
+    ct('alveolus', ax - R - 8, ay + fs * 0.35, fs, { col: C.mute, al: 'r' });
+    ct('venous', xl, ym - (nums ? lh * 0.25 : -fs * 0.35), fs, { col: C.mute, al: 'r' }); if (nums) ct(pct(st.v), xl, ym + lh * 0.75, fs, { b: 1, al: 'r' });
+    ct('arterial', xr, ym - (nums ? lh * 0.25 : -fs * 0.35), fs, { col: C.mute }); if (nums) ct(pct(st.a), xr, ym + lh * 0.75, fs, { b: 1 });
+    ct('brain', ax + Rb + 8, yBrain + twB / 2 + ink + fs * 1.02, fs, { col: C.mute });
+    ct('the rest of the body', ax, yBody + tw / 2 + ink + fs * 1.05, fs, { col: C.mute, al: 'c' });
+    if (lane === 'rl') { ct(pct(1 - rl) + ' passes the lung', xL + tw / 2 + ink + 8, yLung + tw / 2 + ink + fs * 1.02, fs, { col: C.mute }); ct(pct(rl) + ' bypasses it', ax, yShunt + twS / 2 + ink + fs * 1.02, fs, { b: 1, al: 'c' }); }
+    if (lane === 'lr') ct(pct(lr) + ' goes round again', ax, yShunt + twS / 2 + ink + fs * 1.02, fs, { b: 1, al: 'c' });
+  }
+
+  /* ---------- plain bars for a handful of values ----------
+     rows [{name, v, text, sd, hide, col}], o {fs, max, title, note, ref: {v, label}} */
+  function bars(b, rows, o) {
+    var g = K.ctx(), fs = o.fs, sh = K.shapes(), wn = 0, wt = 0, foot = (o.ref || o.note) ? fs * 1.6 : 0, head = o.title ? fs * 1.7 : 0;
+    rows.forEach(function (r) { wn = Math.max(wn, K.measure(r.name, fs, r.strong)); wt = Math.max(wt, K.measure(r.text, fs, 1)); });
+    var rh = clamp((b.h - head - foot) / rows.length, fs * 1.45, fs * 4.2), bh = Math.min(rh * 0.5, fs * 2.1), used = head + rh * rows.length + foot, y0 = b.y + Math.max(0, (b.h - used) * 0.4), y = y0 + head;
+    var x0 = b.x + wn + 12, wmax = b.x + b.w - x0 - wt - 12, xr = o.ref ? x0 + wmax * o.ref.v / o.max : 0;
+    if (o.title) ct(o.title, b.x, y0 + fs, fs, {});
+    if (o.ref && sh) seg(g, xr, y - 2, xr, y + rh * rows.length + 3, 'rgba(27,35,32,.55)', 1.5, [6, 5]);
+    rows.forEach(function (r, j) {
+      var cy = y + rh * (j + 0.5), w = wmax * r.v / o.max, tx = x0 + wmax * ((r.v + (r.sd || 0)) / o.max) + 8;
+      ct(r.name, b.x, cy + fs * 0.35, fs, { b: !!r.strong });
+      if (r.hide) { ct('?', x0 + 4, cy + fs * 0.4, fs * 1.2, { b: 1 }); return; }
+      if (sh) {
+        g.fillStyle = r.col || COL.a; g.strokeStyle = C.ink; g.lineWidth = 1.5; rr(g, x0, cy - bh / 2, Math.max(3, w), bh, Math.min(4, bh / 2)); g.fill(); g.stroke();
+        if (r.sd) { var a = x0 + wmax * (r.v - r.sd) / o.max, z = x0 + wmax * (r.v + r.sd) / o.max; seg(g, a, cy, z, cy, C.ink, 1.5); seg(g, a, cy - 4, a, cy + 4, C.ink, 1.5); seg(g, z, cy - 4, z, cy + 4, C.ink, 1.5); }
+        if (o.ref) { g.fillStyle = C.paper; g.fillRect(tx - 3, cy - fs * 0.62, K.measure(r.text, fs, 1) + 6, fs * 1.24); }   // the value stays clear of the reference line
+      }
+      ct(r.text, tx, cy + fs * 0.35, fs, { b: 1 });
+    });
+    if (o.ref) ct(o.ref.label, xr, y + rh * rows.length + fs * 1.25, fs, { col: C.mute, al: 'c' });
+    else if (o.note) ct(o.note, b.x, y + rh * rows.length + fs * 1.25, fs, { col: C.mute });
+  }
+
+  /* ---------- two times on a logarithmic axis, joined: the longer the line, the greater the slowing ---------- */
+  function dumbbells(b, rows, o) {
+    var g = K.ctx(), fs = o.fs, sh = K.shapes(), wn = 0, T = [10, 30, 60, 180, 600], TL = ['10 s', '30 s', '1 min', '3 min', '10 min'];
+    rows.forEach(function (r) { wn = Math.max(wn, K.measure(r.name, fs)); });
+    var x0 = b.x + wn + 16, x1 = b.x + b.w - K.measure('10 min', fs) / 2 - 2, y0 = b.y + fs * 1.7, y1 = b.y + b.h - fs * 3.3, rh = (y1 - y0) / rows.length;
+    function X(s) { return x0 + (x1 - x0) * (Math.log(s) - Math.log(8)) / (Math.log(600) - Math.log(8)); }
+    ct(o.title, b.x, b.y + fs, fs, {});
+    T.forEach(function (t, i) { if (sh) seg(g, X(t), y0, X(t), y1, COL.grid, 1); ct(TL[i], X(t), y1 + fs * 1.25, fs, { al: 'c', col: C.mute }); });
+    if (sh) seg(g, x0 - 8, y1, x1 + 4, y1, C.ink, 1.5);
+    rows.forEach(function (r, j) {
+      var cy = y0 + rh * (j + 0.5), xa = X(r.a), xb = X(r.b);
+      ct(r.name, b.x, cy + fs * 0.35, fs, {});
+      if (sh) {
+        seg(g, xa, cy, xb, cy, C.ink, 3);
+        g.lineWidth = 2; g.strokeStyle = C.ink; g.fillStyle = C.paper; g.beginPath(); g.arc(xa, cy, 6, 0, TAU); g.fill(); g.stroke();
+        g.fillStyle = COL.a; g.beginPath(); g.arc(xb, cy, 6, 0, TAU); g.fill(); g.stroke();
+      }
+      ct(r.text, (xa + xb) / 2, cy - 11, fs, { b: 1, al: 'c' });
+    });
+    var ly = y1 + fs * 2.75, lx = b.x;
+    if (sh) { g.lineWidth = 2; g.strokeStyle = C.ink; g.fillStyle = C.paper; g.beginPath(); g.arc(lx + 7, ly - fs * 0.33, 6, 0, TAU); g.fill(); g.stroke(); }
+    var w1 = ct('no shunt', lx + 19, ly, fs, {});
+    if (sh) { g.fillStyle = COL.a; g.beginPath(); g.arc(lx + 19 + w1 + 24, ly - fs * 0.33, 6, 0, TAU); g.fill(); g.stroke(); }
+    ct('40% shunt', lx + 19 + w1 + 36, ly, fs, {});
+  }
+
+  /* ---------- shared pieces of the scenes ---------- */
+  function box(W, H, fs) { var p = clamp(Math.round(W * 0.036), 12, 44), pt = clamp(Math.round(H * 0.03), 8, 26); return { x: p, y: pt, w: W - 2 * p, h: H - pt - Math.max(6, pt * 0.6) }; }
+  function capW(b, max) { if (b.w > max) { b.x += (b.w - max) / 2; b.w = max; } return b; }
+  function levels(R, t) { return { A: G.at(R, 'A', t), a: G.at(R, 'a', t), b: G.at(R, 'b', t), v: G.at(R, 'v', t) }; }
+  function mon3(R, t, x) {
+    var L = levels(R, t), m = x || 1, f = x ? function (v) { return (v * m).toFixed(1) + '<small>%</small>'; } : pv;
+    return [{ lab: x ? 'End-tidal' : 'Alveolar', val: f(L.A), sz: 'l', col: BAND.A }, { lab: 'Arterial', val: f(L.a), col: BAND.a }, { lab: 'Brain', val: f(L.b), col: BAND.b }];
+  }
+  function zoomOf(S, e) { return sm(S, 'zv', S.zoom || 10, e, 5); }
+  function sameStep(S, e) { if (S.st !== e.step) { S.st = e.step; S.zoom = 10; S.hold = null; return false; } return true; }
+  function agentBtns(S, list, cls) {
+    return '<div class="plc ' + cls + '" role="group" aria-label="Agent">' + list.map(function (a) { return '<button data-ag="' + a + '" aria-pressed="' + (a === S.agent) + '">' + NAME[a] + '</button>'; }).join('') + '</div>';
+  }
+  function toolBtns(S, hold) {
+    return '<div class="plc g2 gt" role="group" aria-label="Chart">' + '<button data-zoom aria-pressed="' + (S.zoom === 30) + '">30 minutes</button>' +
+      (hold ? '<button data-hold aria-pressed="' + !!S.hold + '">' + (S.hold ? 'Let the curve go' : 'Hold this curve') + '</button>' : '') + '</div>';
+  }
+  function bindTools(ctl, X, snap) {
+    function on(sel, fn) { [].forEach.call(ctl.querySelectorAll(sel), function (b) { b.addEventListener('click', function () { fn(b); X.rerender(); }); }); }
+    on('[data-ag]', function (b) { X.S().agent = b.getAttribute('data-ag'); });
+    on('[data-zoom]', function () { var S = X.S(); S.zoom = S.zoom === 30 ? 10 : 30; if (S.zoom === 10 && X.P().t > 10) X.set({ t: 10 }); });
+    on('[data-hold]', function () { var S = X.S(); S.hold = S.hold ? null : snap(X.P(), S); });
+    on('[data-view]', function (b) { X.S().view = b.getAttribute('data-view'); });
+  }
+  function qHTML(opts, ans) {
+    return '<div><span class="pt">Predict</span></div><div class="qq"></div><div class="opts">' + opts.map(function (o, i) { return '<div class="opt' + (i === ans ? ' ans' : '') + '"><b>' + 'ABCD'[i] + '</b>' + o + '</div>'; }).join('') + '</div>';
+  }
+  function scene(d) {
+    var pr = B.pred[d.id], text = [{ b: [0, 99], c: 'src', h: d.src || SRC }], k;
+    if (pr) text.push({ b: [pr.at, pr.at], rb: pr.at + 1, c: 'qb w', h: qHTML(pr.o, pr.a) });
+    window.SCRIPT[d.id] = B.steps(d.id);
+    var sc = { id: d.id, name: d.name, P: d.P || {}, beats: d.beats, text: text, ctl: d.ctl, mon: d.mon, begin: function (X) { XX = X; } };
+    if (d.pic) sc.shortBelow = 660;             // on a phone shorter than this the picture keeps its size and the words and controls scroll beneath it, as in the lung lab
+    for (k in d) if (!(k in sc) && k !== 'pic' && k !== 'src' && k !== 'steps') sc[k] = d[k];
+    if (window.SCRIPT[d.id].length !== d.beats.length) throw new Error('steps and beats differ in ' + d.id);
+    SC.push(sc);
+    if (d.pic) APP.ovr(d.id, { layout: function (W, H, S) { S.G = { W: W, H: H }; }, draw: function (P, M, E) { HIT = []; d.pic(P, E, E.S.G.W, E.S.G.H, E.S); if (cv0.classList.contains('gdrag') !== (HIT.length > 0)) cv0.classList.toggle('gdrag', HIT.length > 0); } });
+    return sc;
+  }
+
+  /* ================= 35. the chapter opens ================= */
+  var ADULT = { agent: 'sevo', age: 'adult' };
+  scene({
+    id: 'g_open', name: 'Anaesthetic gases', grp: 'How anaesthetic gases get into the blood', P: {}, beats: [{}],
+    words: function () {
+      return '<div class="sl-mega gm">How anaesthetic gases get into the blood</div><p class="say">' + B.words.g_open[0] + '</p>';
+    },
+    pic: function (P, E, W, H) {
+      var fs = fsOf(W), t = E.qc ? 3 : 3 * ease(clamp(E.t / 10, 0, 1)), L = levels(run(ADULT), t); L.bs = B.n.brainShare; E.S.t = t;
+      circuit(capW(box(W, H, fs), 760), L, { fs: fs }, E);
+    },
+    mon: function (P, M, E) { return mon3(run(ADULT), E.S.t === undefined ? 3 : E.S.t); }
+  });
+
+  /* ================= 36. the race to the brain ================= */
+  scene({
+    id: 'g_race', name: 'The race to the brain', P: { t: 2, rev: 0 }, beats: [{}, { to: { rev: 1 }, dur: 3.2 }, {}, {}, {}],
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), R = run(ADULT), b = box(W, H, fs), s = E.step; sameStep(S, E);
+      if (s === 0) { var t0 = E.qc ? P.t : P.t * ease(clamp(E.bt / 7, 0, 1)), L = levels(R, t0); L.bs = B.n.brainShare; S.t = t0; circuit(capW(b, 760), L, { fs: fs }, E); return; }
+      S.t = P.t;
+      var zm = zoomOf(S, E), a1 = E.a('art', 3), far = clamp((zm - 10) / 20, 0, 1), cs = [];
+      if (s >= 4 && far > 0.02) { cs.push(cur(R, 'm', { col: COL.tis, w: 2, label: 'muscle', thin: 1, alpha: far })); cs.push(cur(R, 'f', { col: COL.tis, w: 2, dash: [2, 4], label: 'fat', thin: 1, alpha: far })); }
+      cs.push(cur(R, 'A', { label: s >= 3 ? 'alveolar' : 'alveolar', dot: 1, upto: s === 1 ? P.rev : 1 }));
+      if (s >= 3) { cs.push(cur(R, 'a', { dash: [7, 7], alpha: a1, label: 'arterial', dot: 0 })); cs.push(cur(R, 'b', { alpha: a1, label: 'brain', dot: a1 > 0.5 })); }
+      chart(b, { fs: fs, xmax: zm, ytitle: 'share of the inspired level', curves: cs, cursor: s === 1 && P.rev < 0.25 ? null : P.t });
+    },
+    ctlMore: function (s, X) { return s === 4 ? toolBtns(X.S(), false) : ''; },
+    bind: function (el, X, ctl) { bindTools(ctl, X); },
+    mon: function (P, M, E) { var m = mon3(run(ADULT), E.S.t === undefined ? P.t : E.S.t); return E.step >= 3 || E.step === 0 ? m : [m[0]]; }
+  });
+
+  /* ================= 37. solubility ================= */
+  var VAP = ['des', 'sevo', 'iso', 'hal'];
+  scene({
+    id: 'g_sol', name: 'Solubility', P: { t: 5 }, beats: [{}, {}, {}, { to: { t: 1 }, dur: 1 }, { to: { t: 10 }, dur: 5 }, { to: { t: 2 }, dur: 1 }],
+    enter: function (S) { S.agent = 'sevo'; },
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, cs = [], a; sameStep(S, E);
+      if (s <= 1) {
+        bars(capW(b, 620), ['des', 'n2o', 'sevo', 'iso', 'hal'].map(function (a) { return { name: NAME[a], v: G.bloodGas(a), text: G.bloodGas(a).toFixed(2), strong: a === 'des' || a === 'hal' }; }),
+          { fs: fs, max: 2.7, title: 'what a litre of blood holds, against a litre of gas', ref: { v: 1, label: 'a litre of gas' } });
+        return;
+      }
+      if (s === 2) {
+        VAP.forEach(function (a) { var em = a === 'des' || a === 'hal'; cs.push(cur(run({ agent: a }), 'A', { label: NAME[a], thin: !em, w: em ? 2.8 : 1.8, alpha: em ? 1 : 0.6, dot: em })); });
+        chart(b, { fs: fs, xmax: 10, ytitle: 'alveolar level, share of inspired', curves: cs, cursor: P.t }); return;
+      }
+      if (s === 3 || s === 4) {
+        var R = run(ADULT), out = B.n.out * (s === 4 ? 1 - G.at(R, 'v', P.t) / Math.max(0.01, G.at(R, 'A', P.t)) : 1), hs = strip({ x: b.x, y: b.y, w: b.w }, { fs: fs, inn: G.AGES.adult.va, out: out });
+        ['des', 'hal'].forEach(function (a) { cs.push(cur(run({ agent: a }), 'A', { label: NAME[a], thin: 1, w: 1.8, alpha: 0.6 })); });
+        cs.push(cur(R, 'A', { label: NAME.sevo, dot: 1 }));
+        var kn = s === 3 ? [{ y: B.n.kneeD, alpha: 0.55, len: 0.1 }, { y: B.n.kneeS, label: pct(B.n.kneeS), below: 1 }, { y: B.n.kneeH, alpha: 0.55, len: 0.1 }] : [{ y: G.AGES.adult.va / (G.AGES.adult.va + out), len: 0.1 }];
+        chart({ x: b.x, y: b.y + hs + 4, w: b.w, h: b.h - hs - 4 }, { fs: fs, xmax: 10, ytitle: 'alveolar level, share of inspired', curves: cs, cursor: P.t, knees: kn }); return;
+      }
+      a = S.agent; var Rn = run({ agent: a }), zm = zoomOf(S, E);
+      if (S.hold) cs.push(cur(run(S.hold.o), 'A', { dash: [5, 5], w: 2, label: S.hold.label, thin: 1 }));
+      cs.push(cur(Rn, 'A', { label: 'alveolar', dot: 1 })); cs.push(cur(Rn, 'b', { label: 'brain', dot: 1 }));
+      chart(b, { fs: fs, xmax: zm, ytitle: NAME[a].toLowerCase() + (a === 'n2o' ? ' at 70%' : '') + ', share of the inspired level', curves: cs, cursor: P.t });
+    },
+    ctlMore: function (s, X) { return s === 5 ? agentBtns(X.S(), AGENTS, 'g5') + toolBtns(X.S(), true) : ''; },
+    bind: function (el, X, ctl) { bindTools(ctl, X, function (P, S) { return { o: { agent: S.agent }, label: NAME[S.agent].toLowerCase() }; }); },
+    mon: function (P, M, E) {
+      var s = E.step, S = E.S;
+      if (s <= 1) return [{ lab: 'Desflurane, blood/gas', val: G.bloodGas('des').toFixed(2), sz: 'l' }, { lab: 'Halothane, blood/gas', val: G.bloodGas('hal').toFixed(2), sz: 'l' }];
+      if (s === 2) return [{ lab: 'Desflurane, alveolar', val: pv(G.at(run({ agent: 'des' }), 'A', P.t)), sz: 'l', col: BAND.A }, { lab: 'Halothane, alveolar', val: pv(G.at(run({ agent: 'hal' }), 'A', P.t)), sz: 'l', col: BAND.A }];
+      if (s === 3 || s === 4) { var R = run(ADULT), out = B.n.out * (s === 4 ? 1 - G.at(R, 'v', P.t) / Math.max(0.01, G.at(R, 'A', P.t)) : 1); return [{ lab: 'Breaths deliver', val: lpm(G.AGES.adult.va) }, { lab: 'Blood removes', val: lpm(out), col: BAND.a }, { lab: 'Alveolar', val: pv(G.at(R, 'A', P.t)), sz: 'l', col: BAND.A }]; }
+      return mon3(run({ agent: S.agent || 'sevo' }), P.t);
+    }
+  });
+
+  /* ================= 38. nitrous oxide ================= */
+  scene({
+    id: 'g_n2o', name: 'Nitrous oxide', P: { t: 2, n2o: 0.7 }, beats: [{}, {}, { to: { t: 1 }, dur: 1 }, { to: { t: 2 }, dur: 1 }, {}],
+    ctl: [{ k: 'n2o', lab: 'Nitrous oxide given with it', min: 0, max: 0.7, step: 0.01, fmt: pct, b: [4, 4] }],
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, cs = [], des = run({ agent: 'des' }), N70 = run({ agent: 'n2o', fi: 0.7 }), N1 = run({ agent: 'n2o', fi: 0.01 }), a1 = E.a('n', 1); sameStep(S, E);
+      if (s <= 1) {
+        cs.push(cur(des, 'A', { label: 'desflurane', dot: 1, w: 2.2 }));
+        if (s === 1) { cs.push(cur(N1, 'A', { label: 'nitrous oxide, 1%', thin: 1, w: 2, dash: [5, 5], alpha: a1, dot: 1 })); cs.push(cur(N70, 'A', { label: 'nitrous oxide, 70%', alpha: a1, dot: 1, w: 3 })); }
+        chart(b, { fs: fs, xmax: 10, ytitle: 'alveolar level, share of inspired', curves: cs, cursor: P.t }); return;
+      }
+      if (s === 2) {
+        cs.push(cur(N1, 'A', { label: 'at 1%', thin: 1, w: 2, dash: [5, 5] })); cs.push(cur(N70, 'A', { label: 'at 70%', dot: 1, w: 3 }));
+        chart(b, { fs: fs, xmax: 10, ytitle: 'nitrous oxide: alveolar level, share of inspired', curves: cs, cursor: P.t }); return;
+      }
+      var nn = s === 3 ? 0.7 : q(P.n2o, 0.01), R = run({ agent: 'sevo', n2o: nn }), R0 = run(ADULT);
+      cs.push(cur(R0, 'A', { label: 'sevoflurane alone', thin: 1, w: 2, dash: [5, 5] }));
+      if (nn > 0.004) cs.push(cur(R, 'N', { label: 'nitrous oxide', thin: 1, w: 1.8, alpha: 0.75 }));
+      cs.push(cur(R, 'A', { label: 'sevoflurane', dot: 1, w: 3 }));
+      chart(b, { fs: fs, xmax: 10, ytitle: 'alveolar level, share of inspired', curves: cs, cursor: P.t });
+    },
+    mon: function (P, M, E) {
+      var s = E.step, t = P.t, N70 = run({ agent: 'n2o', fi: 0.7 });
+      if (s === 0) return [{ lab: 'Desflurane, alveolar', val: pv(G.at(run({ agent: 'des' }), 'A', t)), sz: 'l', col: BAND.A }];
+      if (s === 1) return [{ lab: 'Nitrous oxide, 70%', val: pv(G.at(N70, 'A', t)), sz: 'l', col: BAND.A }, { lab: 'Desflurane', val: pv(G.at(run({ agent: 'des' }), 'A', t)), col: BAND.A }, { lab: 'Nitrous oxide, 1%', val: pv(G.at(run({ agent: 'n2o', fi: 0.01 }), 'A', t)), col: BAND.A }];
+      if (s === 2) return [{ lab: 'Into the alveoli', val: lpm(G.at(N70, 'vi', t)), sz: 'l' }, { lab: 'Out again', val: lpm(G.AGES.adult.va) }, { lab: 'Taken up by blood', val: lpm(G.at(N70, 'u', t)), col: BAND.a }];
+      var nn = s === 3 ? 0.7 : q(P.n2o, 0.01), R = run({ agent: 'sevo', n2o: nn });
+      return [{ lab: 'Sevoflurane', val: pv(G.at(R, 'A', t)), sz: 'l', col: BAND.A }, { lab: 'Sevoflurane alone', val: pv(G.at(run(ADULT), 'A', t)), col: BAND.A }, { lab: 'Nitrous oxide', val: nn > 0.004 ? pv(G.at(R.N, 'A', t)) : '–', col: BAND.A }];
+    }
+  });
+
+  /* ================= 39. ventilation and cardiac output ================= */
+  var AD = G.AGES.adult;
+  function vqo(P, S) { return { agent: S.agent || 'sevo', va: q(P.va, 0.05), co: q(P.co, 0.05), frc: q(P.frc, 0.01) }; }
+  scene({
+    id: 'g_vq', name: 'Breathing and blood flow', P: { va: AD.va, co: AD.co, frc: AD.frc, t: 2 },
+    beats: [{}, { to: { co: 2 * AD.co }, dur: 2.6 }, { to: { co: AD.co, va: 2 * AD.va }, dur: 2.6 }, { to: { va: AD.va, frc: AD.frc / 2, t: 0.25 }, dur: 2.2 }, { to: { frc: AD.frc, t: 2 }, dur: 1 }],
+    ctl: [{ k: 'va', lab: 'Ventilation', min: 1, max: 10, step: 0.1, fmt: function (v) { return v.toFixed(1) + ' L/min'; }, b: [4, 4] }, { k: 'co', lab: 'Cardiac output', min: 2, max: 10, step: 0.1, fmt: function (v) { return v.toFixed(1) + ' L/min'; }, b: [4, 4] },
+      { k: 'frc', lab: 'FRC', min: 0.8, max: 3, step: 0.02, fmt: function (v) { return v.toFixed(2) + ' L'; }, b: [4, 4] }],
+    enter: function (S) { S.agent = 'sevo'; },
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, cs = [], o = vqo(P, S), R = run(o), lam = G.bloodGas(o.agent), zm = s === 3 ? sm(S, 'z3', 2, E, 4) : s === 4 ? zoomOf(S, E) : sm(S, 'z3', 10, E, 4); sameStep(S, E);
+      var hs = s === 4 && H < 270 ? -4 : strip({ x: b.x, y: b.y, w: b.w }, { fs: fs, inn: o.va, out: lam * o.co }), R0 = run({ agent: o.agent });
+      if (s === 4 && S.hold) cs.push(cur(run(S.hold.o), 'A', { dash: [5, 5], w: 2, label: 'held', thin: 1 }));
+      else if (s >= 1 && s <= 3) cs.push(cur(R0, 'A', { dash: [5, 5], w: 2, label: 'before', thin: 1 }));
+      cs.push(cur(R, 'A', { label: 'alveolar', dot: 1, w: 3 }));
+      if (s === 4 || s === 1) cs.push(cur(R, 'b', { label: 'brain', dot: 1 }));
+      chart({ x: b.x, y: b.y + hs + 4, w: b.w, h: b.h - hs - 4 }, { fs: fs, xmax: zm, xsec: zm < 3.5, ytitle: 'sevoflurane, share of the inspired level', curves: cs, cursor: Math.min(P.t, zm), knees: [{ y: o.va / (o.va + lam * o.co), len: 0.07 }] });
+    },
+    ctlMore: function (s, X) { return s === 4 ? toolBtns(X.S(), true) : ''; },
+    bind: function (el, X, ctl) { bindTools(ctl, X, function (P, S) { return { o: vqo(P, S), label: 'held' }; }); },
+    mon: function (P, M, E) {
+      var o = vqo(P, E.S), R = run(o);
+      return [{ lab: 'Breaths deliver', val: lpm(o.va) }, { lab: 'Blood removes', val: lpm(G.bloodGas(o.agent) * o.co), col: BAND.a }, { lab: 'Alveolar', val: pv(G.at(R, 'A', P.t)), sz: 'l', col: BAND.A }, { lab: 'Brain', val: pv(G.at(R, 'b', P.t)), col: BAND.b }];
+    }
+  });
+
+  /* ================= 40. why children are faster ================= */
+  var AGES3 = ['infant', 'child', 'adult'], WT = { infant: 0.9, child: 0.72, adult: 0.55 };
+  scene({
+    id: 'g_kids', name: 'Why children are faster', P: { t: 2 }, beats: [{}, {}, {}, {}, {}, {}],
+    enter: function (S) { S.agent = 'hal'; S.view = 'A'; },
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, cs = [], ag = s === 4 ? 'sevo' : s === 5 ? S.agent : 'hal', key = s === 0 ? 'b' : s === 5 ? S.view : 'A'; sameStep(S, E);
+      if (s === 2 || s === 3) {
+        var rows = AGES3.map(function (a) { var A = G.AGES[a], sh = G.shares(a), v = s === 2 ? A.va / A.frc : sh.brn + sh.vro; return { name: AGE[a], v: v, text: s === 2 ? v.toFixed(1) + ' L' : pct(v), col: s === 2 ? C.air : COL.a }; });
+        bars(capW(b, 620), rows, { fs: fs, max: s === 2 ? 6.4 : 1.12, title: s === 2 ? 'alveolar gas moved a minute, for each litre of FRC' : 'share of the blood flow to the vessel-rich organs' }); return;
+      }
+      var zm = s === 5 ? zoomOf(S, E) : 10;
+      AGES3.slice().reverse().forEach(function (a) {
+        if (s === 0 && a !== 'adult') return;
+        cs.push(cur(run({ agent: ag, age: a }), key, { col: key === 'b' ? COL.b : COL.A, label: AGE[a], w: a === 'infant' ? 3 : a === 'child' ? 2.4 : 1.8, alpha: WT[a] + 0.1, dot: 1 }));
+      });
+      chart(b, { fs: fs, xmax: zm, ytitle: NAME[ag].toLowerCase() + ': ' + (key === 'b' ? 'brain' : 'alveolar') + ' level, share of inspired', curves: cs, cursor: P.t,
+        marks: s === 1 ? [{ t: 5, y: 0.67, fill: C.hi }] : null, legend: s === 1 ? [{ mark: 1, fill: C.hi, label: 'measured in 7 infants' }] : null });
+    },
+    ctlMore: function (s, X) {
+      var S = X.S();
+      return s === 5 ? agentBtns(S, AGENTS, 'g5') + '<div class="plc g3 gt" role="group" aria-label="Chart"><button data-view="A" aria-pressed="' + (S.view === 'A') + '">Alveolus</button><button data-view="b" aria-pressed="' + (S.view === 'b') + '">Brain</button><button data-zoom aria-pressed="' + (S.zoom === 30) + '">30 minutes</button></div>' : '';
+    },
+    bind: function (el, X, ctl) { bindTools(ctl, X); },
+    mon: function (P, M, E) {
+      var s = E.step, S = E.S, ag = s === 4 ? 'sevo' : s === 5 ? (S.agent || 'hal') : 'hal', key = s === 0 ? 'b' : s === 5 ? (S.view || 'A') : 'A', col = key === 'b' ? BAND.b : BAND.A;
+      if (s === 0) return [{ lab: 'Adult, brain', val: pv(G.at(run({ agent: 'hal' }), 'b', P.t)), sz: 'l', col: BAND.b }, { lab: 'Infant, brain', val: '?', sz: 'l', col: BAND.b }];
+      if (s === 2) return AGES3.map(function (a, i) { var A = G.AGES[a]; return { lab: AGE[a], val: (A.va / A.frc).toFixed(1) + '<small>L/min</small>', sz: i ? '' : 'l' }; });
+      if (s === 3) return AGES3.map(function (a, i) { var sh = G.shares(a); return { lab: AGE[a], val: pv(sh.brn + sh.vro), sz: i ? '' : 'l' }; });
+      return AGES3.map(function (a, i) { return { lab: AGE[a] + (i ? '' : key === 'b' ? ', brain' : ', alveolar'), val: pv(G.at(run({ agent: ag, age: a }), key, P.t)), col: col, sz: i ? '' : 'l' }; });
+    }
+  });
+
+  /* ================= 41. right-to-left shunt ================= */
+  function kid(a, rl, lr) { return { agent: a || 'sevo', age: 'child', rl: rl || 0, lr: lr || 0 }; }
+  function shuntChart(b, fs, a, rl, t, o) {
+    var R = run(kid(a, rl)), R0 = run(kid(a)), cs = [];
+    cs.push(cur(R0, 'A', { col: COL.dim, dash: [5, 5], w: 1.8, label: o.small ? null : 'no shunt', thin: 1 }));
+    if (o.hold) { cs.push(cur(run(o.hold.o), 'A', { dash: [2, 4], w: 2 })); cs.push(cur(run(o.hold.o), 'a', { dash: [2, 4], w: 2, label: o.hold.label, thin: 1 })); }
+    cs.push(cur(R, 'A', { label: o.small ? null : 'alveolar', dot: 1, w: 2.8 })); cs.push(cur(R, 'a', { label: o.small ? null : 'arterial', dot: rl > 0.004, w: 2.8, dash: rl > 0.004 ? null : [7, 7] }));
+    if (o.brain) cs.push(cur(R, 'b', { label: 'brain', dot: 1, w: 2.2 }));
+    return chart(b, { fs: fs, xmax: o.xmax || 10, ytitle: o.ytitle, title: o.title, noY: o.noY, mr: o.mr, curves: cs, cursor: t, legend: o.legend });
+  }
+  scene({
+    id: 'g_rl', name: 'Right-to-left shunt', P: { rl: B.shunt, t: 2 }, beats: [{}, {}, {}, {}, {}, {}, {}],
+    ctl: [{ k: 'rl', lab: 'Blood bypassing the lung', min: 0, max: 0.5, step: 0.01, fmt: pct, b: [6, 6] }],
+    enter: function (S) { S.agent = 'sevo'; },
+    more: function (s) { return s === 1 ? '<div class="geq">arterial = (1 − shunt) × alveolar + shunt × mixed venous</div>' : ''; },
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, rl = q(P.rl, 0.01); sameStep(S, E);
+      if (s <= 1) {
+        var open = s === 0 && !E.qc ? ease(clamp(E.bt / 2.4, 0, 1)) : 1, L = levels(run(kid('sevo', q(rl * open, 0.01))), P.t); L.bs = G.shares('child').brn; L.rl = rl * open;
+        circuit(capW(b, 760), L, { fs: fs, lane: 'rl', nums: s === 1 }, E); return;
+      }
+      if (s === 2 || s === 3) { shuntChart(b, fs, 'sevo', rl, P.t, { ytitle: 'sevoflurane, share of the inspired level' }); return; }
+      if (s === 4) {
+        var gp = clamp(b.w * 0.04, 10, 34), wy = Math.ceil(K.measure('100%', fs)) + 8, w2 = (b.w - gp - wy) / 2, lg = fs * 4.1, hh = b.h - lg;
+        shuntChart({ x: b.x, y: b.y, w: w2 + wy, h: hh }, fs, 'des', rl, P.t, { title: 'Desflurane', small: 1, mr: 8 });
+        shuntChart({ x: b.x + w2 + wy + gp - 8, y: b.y, w: w2 + 8, h: hh }, fs, 'hal', rl, P.t, { title: 'Halothane', small: 1, noY: 1, mr: 8 });
+        var g = K.ctx(), ly = b.y + hh + fs * 1.1, items = [[COL.A, null, 'alveolar'], [COL.a, null, 'arterial'], [COL.dim, [5, 5], 'no shunt']], lx = b.x + wy;
+        items.forEach(function (it) { if (K.shapes()) seg(g, lx, ly - fs * 0.33, lx + 22, ly - fs * 0.33, it[0], 2.6, it[1]); lx += 28; lx += ct(it[2], lx, ly, fs, {}) + 16; });
+        return;
+      }
+      if (s === 5) {
+        dumbbells(capW(b, 700), ['des', 'n2o', 'sevo', 'iso', 'hal'].map(function (a) { var t0 = 60 * G.timeTo(run(kid(a)), 'a', 0.5), t1 = 60 * G.timeTo(run(kid(a, B.shunt)), 'a', 0.5); return { name: NAME[a], a: t0, b: t1, text: '× ' + (t1 / t0).toFixed(1) }; }),
+          { fs: fs, title: 'time for arterial blood to reach half the inspired level' }); return;
+      }
+      shuntChart(b, fs, S.agent, rl, P.t, { ytitle: NAME[S.agent].toLowerCase() + ', share of the inspired level', brain: 1, xmax: zoomOf(S, E), hold: S.hold });
+    },
+    ctlMore: function (s, X) { return s === 6 ? agentBtns(X.S(), ['des', 'sevo', 'hal'], 'plc3') + toolBtns(X.S(), true) : ''; },
+    bind: function (el, X, ctl) { bindTools(ctl, X, function (P, S) { return { o: kid(S.agent, q(P.rl, 0.01)), label: 'held' }; }); },
+    mon: function (P, M, E) {
+      var s = E.step;
+      if (s === 5) return ['des', 'sevo', 'hal'].map(function (a, i) { return { lab: NAME[a], val: '× ' + (G.timeTo(run(kid(a, B.shunt)), 'a', 0.5) / G.timeTo(run(kid(a)), 'a', 0.5)).toFixed(1), sz: i ? '' : 'l' }; });
+      return mon3(run(kid(s === 6 ? (E.S.agent || 'sevo') : 'sevo', q(P.rl, 0.01))), P.t);
+    }
+  });
+
+  /* ================= 42. left-to-right shunt ================= */
+  scene({
+    id: 'g_lr', name: 'Left-to-right shunt', P: { lr: 0.5, t: 2 }, beats: [{}, {}, {}],
+    ctl: [{ k: 'lr', lab: 'Lung blood going round again', min: 0, max: 0.6, step: 0.01, fmt: pct, b: [2, 2] }],
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, lr = q(P.lr, 0.01), R = run(kid('sevo', 0, lr)), cs = []; sameStep(S, E);
+      if (s === 0) { var L = levels(R, P.t); L.bs = G.shares('child').brn; L.lr = lr; circuit(capW(b, 760), L, { fs: fs, lane: 'lr' }, E); return; }
+      cs.push(cur(run(kid('sevo')), 'A', { col: COL.dim, dash: [5, 5], w: 5, alpha: 0.55, label: 'no shunt', thin: 1 }));
+      cs.push(cur(R, 'A', { label: 'alveolar', dot: 1 })); cs.push(cur(R, 'a', { dash: [7, 7], label: 'arterial' })); cs.push(cur(R, 'b', { label: 'brain', dot: 1 }));
+      chart(b, { fs: fs, xmax: 10, ytitle: 'sevoflurane, share of the inspired level', curves: cs, cursor: P.t });
+    },
+    mon: function (P, M, E) { var lr = q(P.lr, 0.01), R = run(kid('sevo', 0, lr)), m = mon3(R, P.t); return E.step === 0 ? m : [{ lab: 'Lung blood flow', val: lpm(R.par.qp) }, m[0], m[2]]; }
+  });
+
+  /* ================= 43. the cyanotic child, measured ================= */
+  function kase(rl, fi) { return { agent: 'sevo', age: 'child', fi: fi || CASE.fi, rl: rl || 0 }; }
+  function asleepAt(rl, fi) { return 60 * G.timeTo(run(kase(rl, fi)), 'b', CASE.asleep * CASE.fi / (fi || CASE.fi)); }   // seconds to the brain level called asleep
+  var PCT8 = { yfmt: function (v) { return v + (v === 8 ? '%' : ''); }, yt: [0, 2, 4, 6, 8], ytop: 8.4 };
+  scene({
+    id: 'g_case', name: 'The cyanotic child', P: { rl: CASE.shunt, fi: CASE.fi, t: 0.5 }, beats: [{}, {}, {}, {}, { to: { t: 0.5 } }, { to: { t: 1 } }],
+    ctl: [{ k: 'rl', lab: 'Shunt', min: 0, max: 0.6, step: 0.01, fmt: pct, b: [5, 5] }, { k: 'fi', lab: 'Sevoflurane dialled', min: 0.02, max: 0.08, step: 0.005, fmt: function (v) { return (v * 100).toFixed(1) + '%'; }, b: [5, 5] }],
+    pic: function (P, E, W, H, S) {
+      var fs = fsOf(W), b = box(W, H, fs), s = E.step, rl = q(P.rl, 0.01), fi = s === 5 ? q(P.fi, 0.005) : CASE.fi, R = run(kase(rl, fi)), R0 = run(kase(0, fi)), cs = [], m = fi * 100, th = CASE.asleep * CASE.fi * 100, o; sameStep(S, E);
+      if (s <= 2) {
+        bars(capW(b, 640), [{ name: 'Normal heart', v: CASE.tN, sd: CASE.sdN, text: CASE.tN + ' s', hide: s === 0 }, { name: 'Left-to-right shunt', v: CASE.tL, sd: CASE.sdL, text: CASE.tL + ' s', hide: s < 2 }, { name: 'Cyanotic', v: CASE.tR, sd: CASE.sdR, text: CASE.tR + ' s', hide: s < 2, strong: 1 }],
+          { fs: fs, max: 135, title: 'time to induction, 31 children in each group', note: 'mean, with one standard deviation each side' }); return;
+      }
+      var far = s === 5 ? Math.max(asleepAt(rl, fi), asleepAt(0, fi)) : 0, xm = sm(S, 'xm', far <= 105 ? 2 : far <= 215 ? 4 : far <= 540 ? 10 : 30, E, 5);
+      o = { fs: fs, xmax: xm, xsec: xm < 4.5, ytitle: 'sevoflurane, %', yfmt: PCT8.yfmt, yt: PCT8.yt, ytop: PCT8.ytop, cursor: s === 3 ? null : Math.min(P.t, xm) };
+      if (s === 3 || s === 5) {
+        var tS = asleepAt(rl, fi) / 60, tN = asleepAt(0, fi) / 60;
+        if (rl > 0.004) cs.push(cur(R0, 'b', { mul: m, dash: [5, 5], w: 2, label: 'brain, normal heart', thin: 1 })); cs.push(cur(R, 'b', { mul: m, label: rl > 0.004 ? 'brain, ' + pct(rl) + ' shunt' : 'brain', dot: 1, w: 3 }));
+        if (s === 5) cs.push(cur(R, 'A', { mul: m, label: 'end-tidal', dot: 1 }), cur(R, 'a', { mul: m, label: 'arterial', dot: rl > 0.004, dash: rl > 0.004 ? null : [7, 7] }));
+        o.hline = { y: th, label: 'asleep' }; o.vmarks = []; if (isFinite(tN) && tN <= xm) o.vmarks.push({ t: tN, y: th, label: s === 3 ? Math.round(tN * 60) + ' s' : '', al: 'r' }); if (isFinite(tS) && tS <= xm && Math.abs(tS - tN) > 0.02) o.vmarks.push({ t: tS, y: th, label: s === 3 ? Math.round(tS * 60) + ' s' : '' });
+        o.curves = cs; if (s === 3) { o.yt = [0, 1, 2, 3]; o.ytop = 3.2; o.yfmt = function (v) { return v + (v === 3 ? '%' : ''); }; o.ytitle = 'sevoflurane in the brain, %'; }
+        chart(b, o); return;
+      }
+      cs.push(cur(R0, 'A', { mul: m, dash: [5, 5], w: 2, label: 'normal heart', thin: 1 })); cs.push(cur(R, 'A', { mul: m, label: '50% shunt', dot: 1, w: 3 }));
+      o.curves = cs; o.ytitle = 'end-tidal sevoflurane, %'; o.marks = []; CASE.et.t.forEach(function (t, i) { o.marks.push({ t: t / 60, y: CASE.et.normal[i] }); o.marks.push({ t: t / 60, y: CASE.et.cyan[i], fill: COL.A }); });
+      o.legend = [{ mark: 1, fill: COL.A, label: 'measured, cyanotic' }, { mark: 1, label: 'measured, normal heart' }];
+      chart(b, o);
+    },
+    mon: function (P, M, E) {
+      var s = E.step, rl = q(P.rl, 0.01), fi = s === 5 ? q(P.fi, 0.005) : CASE.fi, R = run(kase(rl, fi)), m = fi * 100, tS = asleepAt(rl, fi);
+      if (s <= 2) return [{ lab: 'Normal heart', val: s ? CASE.tN + '<small>s</small>' : '?' }, { lab: 'Left-to-right', val: s > 1 ? CASE.tL + '<small>s</small>' : '?' }, { lab: 'Cyanotic', val: s > 1 ? CASE.tR + '<small>s</small>' : '?', sz: 'l' }];
+      if (s === 4) return [{ lab: 'End-tidal, 50% shunt', val: (G.at(R, 'A', P.t) * m).toFixed(1) + '<small>%</small>', sz: 'l', col: BAND.A }, { lab: 'End-tidal, normal', val: (G.at(run(kase(0)), 'A', P.t) * m).toFixed(1) + '<small>%</small>', col: BAND.A }];
+      var tN = asleepAt(0, fi);
+      return [{ lab: 'Asleep, model', val: isFinite(tS) && tS < 1800 ? Math.round(tS) + '<small>s</small>' : '–', sz: 'l', col: BAND.b }, { lab: 'Model, no shunt', val: isFinite(tN) && tN < 1800 ? Math.round(tN) + '<small>s</small>' : '–' }, { lab: s === 5 ? 'End-tidal now' : 'Measured, cyanotic', val: s === 5 ? (G.at(R, 'A', P.t) * m).toFixed(1) + '<small>%</small>' : CASE.tR + '<small>s</small>', col: s === 5 ? BAND.A : '' }];
+    }
+  });
+
+  /* ================= 44. five questions ================= */
+  var NQ = B.nq, quiz = { pick: [] };
+  scene({
+    id: 'g_quiz', name: 'Five questions', P: {}, beats: Array.apply(null, new Array(B.len.g_quiz)).map(function () { return {}; }), noMon: true,
+    words: function (s, X, dummy) {
+      var QZ = B.quiz, qi = Math.floor(s / 2), Q = QZ[qi], h, p;
+      if (s === 2 * NQ) {
+        var right = 0; QZ.forEach(function (q0, i) { if (quiz.pick[i] === q0.a) right++; });
+        var done = quiz.pick.filter(function (v) { return v !== undefined; }).length;
+        return '<p class="say"><span class="tag">' + (dummy ? 5 : right) + ' of ' + NQ + '</span> ' + (done < NQ && !dummy ? 'You answered ' + done + ' of the ' + NQ + ' questions. ' : '') + 'Each answer has its scene behind it, and the last question is the one worth getting right every time. The sources for the chapter come next.</p><div class="xrow"><button class="chip" data-again>Try the questions again</button></div>';
+      }
+      var tag = '<span class="tag">Question ' + (qi + 1) + ' of ' + NQ + '</span> ';
+      if (s % 2 === 0) return '<p class="say">' + tag + Q.q + '</p><div class="opts' + (Q.o.some(function (t) { return t.length > 26; }) ? ' one' : '') + '" role="group" aria-label="Pick one answer">' + Q.o.map(function (o, i) { return '<button class="opt" data-qi="' + i + '"><b>' + 'ABCD'[i] + '</b><span>' + o + '</span></button>'; }).join('') + '</div>';
+      p = dummy ? (Q.a + 1) % Q.o.length : quiz.pick[qi];
+      h = '<div class="verdict"><span class="ans' + (Q.o[Q.a].length > 30 ? ' w' : '') + '"><b>' + 'ABCD'[Q.a] + '</b>' + Q.o[Q.a] + '</span>' + (p === undefined ? '' : p === Q.a ? '<span class="you ok">Your answer</span>' : '<span class="you">You picked ' + 'ABCD'[p] + ', ' + Q.o[p] + '</span>') + '</div>';
+      var sn = X.scene(Q.see[0]);
+      return h + '<p class="say">' + Q.x + '</p><div class="xrow"><button class="chip" data-see="' + qi + '">See it in scene ' + (sn.i + 1) + ', ' + sn.name + '</button></div>';
+    },
+    bind: function (el, X) {
+      [].forEach.call(el.querySelectorAll('[data-qi]'), function (b) { b.addEventListener('click', function () { var qi = Math.floor(X.step() / 2); if (qi === 0) quiz.pick = []; quiz.pick[qi] = +b.getAttribute('data-qi'); X.go(X.step() + 1); }); });
+      [].forEach.call(el.querySelectorAll('[data-see]'), function (b) { b.addEventListener('click', function () { var Q = B.quiz[+b.getAttribute('data-see')]; X.see(Q.see[0], Q.see[1], 'the questions'); }); });
+      [].forEach.call(el.querySelectorAll('[data-again]'), function (b) { b.addEventListener('click', function () { quiz.pick = []; X.go(0); }); });
+    },
+    nextLabel: function (s) { return s === 2 * NQ ? 'Sources' : s % 2 === 0 ? 'Show the answer' : s === 2 * NQ - 1 ? 'Your score' : 'Next question'; }
+  });
+
+  /* ================= 45. sources ================= */
+  var OUT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+  function refsHTML() {
+    var R = window.GASREFS || [];
+    return '<div class="refs">' + R.map(function (r) { return r.u ? '<a class="rf" href="' + r.u.replace(/&/g, '&amp;') + '" target="_blank" rel="noopener"><span class="rt">' + r.t + '</span><span class="rm">' + (r.f ? '<span class="tag">Free</span>' : '') + OUT + '</span></a>' : '<div class="rf g0"><span class="rt">' + r.t + '</span></div>'; }).join('') + '</div>';
+  }
+  function modelNotes() {                       // how the model is built and where it is weak, with its own figures
+    function a30(a, fi) { return G.at(run({ agent: a, fi: fi }), 'A', 30).toFixed(2); }
+    var N = G.run({ age: 'adult', agent: 'n2o', fi: 0.8, min: 40, every: 5 }), hi = 0, lo = 9;
+    [16, 25, 36].forEach(function (t) { var d = 1000 * G.at(N, 'u', t) / (1000 / Math.sqrt(t)) - 1; hi = Math.max(hi, d); lo = Math.min(lo, d); });
+    var fix = G.at(G.run({ age: 'adult', agent: 'sevo', fi: DOSE.sevo, n2o: 0.7, hold: 'inspired', min: 3, every: 1 }), 'A', 2);
+    return [
+      'The lung is one well-mixed space the size of the FRC. Blood reaches four groups of tissue side by side: the brain, the other vessel-rich organs, muscle and fat. Blood leaving a tissue is in balance with it, and blood leaving the alveolus is in balance with the alveolar gas. This is the classical model of Eger and of Mapleson.',
+      'Partition coefficients for adults are from Stoelting’s Handbook, table 4-3. In children the blood/gas coefficients of halothane and isoflurane are scaled by the ratios Lerman measured in 1984, child to adult and newborn to adult, and the six-month infant is given the newborn’s ratio. Sevoflurane’s is unchanged (Malviya 1990). Desflurane and nitrous oxide keep their adult values, because no measurements in children were found. The infant’s vessel-rich organs take up half as much halothane and isoflurane as the adult’s (Lerman 1986).',
+      'Organ sizes and blood flows at six months, five years and in the adult are Björkman’s. Children’s alveolar ventilation is set by the carbon dioxide they produce (Lindahl 1989), and their FRC under anaesthesia is von Ungern-Sternberg’s. The adult is the lecture’s adult.',
+      'Checked against measurement: at 30 minutes the model’s adult stands at ' + a30('n2o', 0.675) + ' of inspired for nitrous oxide, ' + a30('des', 0.01) + ' for desflurane, ' + a30('sevo', 0.01) + ' for sevoflurane, ' + a30('iso', 0.01) + ' for isoflurane and ' + a30('hal', 0.01) + ' for halothane. Volunteers reached 0.99, 0.90, 0.85, 0.73 and 0.58 (Yasuda 1991, 8 and 7 volunteers). Nothing was fitted to those figures.',
+      'Where it is weak: between 16 and 36 minutes the model takes up nitrous oxide ' + Math.round(lo * 100) + ' to ' + Math.round(hi * 100) + '% faster than Severinghaus measured. A shunt is a fixed share of the blood, the blood flow to the body is held constant, and the brain keeps its own blood flow whatever the cardiac output. Tanner and colleagues found in a larger model that a left-to-right shunt added to a right-to-left one lessens the slowing, and this model does not show that.',
+      'The concentration and second gas effects come from keeping the lung’s volume constant while the expired ventilation is held, as it is when the end-tidal carbon dioxide is kept constant. With a ventilator that fixes the inspired volume both effects remain and are smaller: sevoflurane with 70% nitrous oxide then reaches ' + pct(fix) + ' at two minutes, where the chapter shows ' + pct(B.n.sg2) + ' (Korman and Mapleson 1997).'
+    ];
+  }
+  scene({
+    id: 'g_refs', name: 'Sources for this chapter', P: {}, beats: [{}], noMon: true,
+    more: function () { return '<p class="gnote"><b>Teaching only.</b> ' + (window.GASNOTE || '') + '</p>' + refsHTML() + '<div class="gmodel"><p class="prac-h">How the model is built</p>' + modelNotes().map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div>'; }
+  });
+
+  /* ================= practise: the anaesthetic gas lab, every control on one induction ================= */
+  /* Its own state is kept here, not in the shell's S, because a QC render sets the patient before the shell clears S.
+     The sliders hold multiples of the chosen patient's normal values and show them in litres, so a new patient keeps the settings. */
+  var LABAGE = { infant: 'Infant, 6 months', child: 'Child, 5 years', adult: 'Adult' }, AGEW = { infant: 'infant', child: 'child', adult: 'adult' };
+  var LAB = { agent: 'sevo', age: 'child', zoom: 10, hold: null }, LABN = { mv: 1, mc: 1, mf: 1, lr: 0, rl: 0, t: 2 };
+  function labReset() { LAB.agent = 'sevo'; LAB.age = 'child'; LAB.zoom = 10; LAB.hold = null; }
+  function labO(P, L) { var A = G.AGES[L.age]; return { agent: L.agent, age: L.age, va: A.va * q(P.mv, 0.05), co: A.co * q(P.mc, 0.05), frc: A.frc * q(P.mf, 0.05), rl: q(P.rl, 0.01), lr: q(P.lr, 0.01) }; }
+  function litres(x) { return x < 1 ? x.toFixed(2) : x.toFixed(1); }
+  function labSnap(P) { return { o: labO(P, LAB), agent: LAB.agent, age: LAB.age }; }
+  function labLine(P, dummy) {             // one line on a large phone whatever the setting: the time in the chart's own m:ss
+    var t = dummy ? Infinity : G.timeTo(run(labO(P, LAB)), 'a', 0.5);
+    return isFinite(t) ? 'Arterial blood reaches half the inspired level at <b>' + clock(t) + '</b>.' : 'Arterial blood is below half the inspired level at <b>30:00</b>.';
+  }
+  function labPic(P, E, W, H, S) {
+    var fs = fsOf(W), b = box(W, H, fs), o = labO(P, LAB), R = run(o), cs = [], zm = sm(S, 'zv', LAB.zoom, E, 5), sh = o.rl > 0.004, hd = LAB.hold, lg = null;
+    if (hd) {
+      var RH = run(hd.o), dif = (hd.agent !== LAB.agent ? ', ' + NAME[hd.agent].toLowerCase() : '') + (hd.age !== LAB.age ? ', ' + AGEW[hd.age] : '');
+      ['A', 'a', 'b'].forEach(function (k) { cs.push(cur(RH, k, { dash: [4, 4], w: 1.8, alpha: 0.85 })); });
+      lg = [{ col: C.ink, w: 2.6, label: 'now' }, { col: C.ink, w: 1.8, dash: [4, 4], label: 'held' + dif }];
+    }
+    cs.push(cur(R, 'A', { label: 'alveolar', dot: 1, w: 2.8 }));
+    cs.push(cur(R, 'a', { label: 'arterial', dot: sh, w: 2.8, dash: sh ? null : [7, 7] }));
+    cs.push(cur(R, 'b', { label: 'brain', dot: 1, w: 2.4 }));
+    chart(b, { fs: fs, xmax: zm, ytitle: NAME[o.agent].toLowerCase() + ', ' + AGEW[o.age] + ': share of inspired', curves: cs, cursor: Math.min(P.t, zm), legend: lg });
+  }
+  function labCtl(k, lab, lo, hi, unit) {
+    return { k: k, lab: lab, min: lo, max: hi, step: 0.05, fmt: function (v) { return litres(v * G.AGES[LAB.age][unit]) + (unit === 'frc' ? ' L' : ' L/min'); } };
+  }
+  var LABQC = [
+    [{ agent: 'sevo', age: 'child' }, {}, null],
+    [{ agent: 'des', age: 'child' }, { rl: 0.4 }, { agent: 'des', age: 'child', P: {} }],
+    [{ agent: 'hal', age: 'adult', zoom: 30 }, { t: 12 }, { agent: 'hal', age: 'infant', P: {} }],
+    [{ agent: 'n2o', age: 'infant' }, { mc: 2, lr: 0.5, mv: 0.6, t: 1 }, null]
+  ];
+  APP.extra({
+    id: 'g_lab', name: 'Anaesthetic gas lab', blurb: 'Every control on one gas induction', noProg: true, shortBelow: 760, P: copyOf(LABN), steps: ['lab'], qcN: LABQC.length,
+    src: SRC + ' The patients are those of scene 40. Ventilation is alveolar ventilation. Each agent is given at a fixed concentration: nitrous oxide 70%, desflurane 6%, sevoflurane 2%, isoflurane 1.2% and halothane 0.8%.',
+    begin: function (X) { labReset(); XX = X; },     // a fresh induction each time the lab is opened; a QC render sets its own patient after this
+    ctl: [labCtl('mv', 'Ventilation', 0.25, 3, 'va'), labCtl('mc', 'Cardiac output', 0.25, 2.5, 'co'), labCtl('mf', 'Lung volume, FRC', 0.4, 1.6, 'frc'),
+      { k: 'lr', lab: 'Left-to-right shunt', min: 0, max: 0.6, step: 0.01, fmt: pct }, { k: 'rl', lab: 'Right-to-left shunt', min: 0, max: 0.5, step: 0.01, fmt: pct }],
+    words: function (s, X, dummy) {
+      return '<p class="say xline" id="x-glab">' + labLine(X.P(), dummy) + '</p><div class="glsel">' +
+        '<select class="gsel" id="g-ag" aria-label="Agent">' + AGENTS.map(function (a) { return '<option value="' + a + '"' + (a === LAB.agent ? ' selected' : '') + '>' + NAME[a] + '</option>'; }).join('') + '</select>' +
+        '<select class="gsel" id="g-age" aria-label="Patient">' + AGES3.map(function (a) { return '<option value="' + a + '"' + (a === LAB.age ? ' selected' : '') + '>' + LABAGE[a] + '</option>'; }).join('') + '</select></div>';
+    },
+    ctlMore: function () {
+      return '<div class="plc g3 gt" role="group" aria-label="Chart"><button data-zoom aria-pressed="' + (LAB.zoom === 30) + '">30 minutes</button><button data-hold aria-pressed="' + !!LAB.hold + '">' +
+        (LAB.hold ? 'Let the curve go' : 'Hold this curve') + '</button><button data-reset>Back to normal</button></div>';
+    },
+    live: function (P) { var el = document.getElementById('x-glab'), h = labLine(P); if (el && el.innerHTML !== h) el.innerHTML = h; },
+    bind: function (el, X, ctl) {
+      function on(root, sel, ev, fn) { var n = root && root.querySelector(sel); if (n) n.addEventListener(ev, function () { fn(n); X.rerender(); }); }
+      on(el, '#g-ag', 'change', function (n) { LAB.agent = n.value; });
+      on(el, '#g-age', 'change', function (n) { LAB.age = n.value; });
+      on(ctl, '[data-zoom]', 'click', function () { LAB.zoom = LAB.zoom === 30 ? 10 : 30; if (LAB.zoom === 10 && X.P().t > 10) X.set({ t: 10 }); });
+      on(ctl, '[data-hold]', 'click', function () { LAB.hold = LAB.hold ? null : labSnap(X.P()); });
+      on(ctl, '[data-reset]', 'click', function () { var t = X.P().t; X.set(copyOf(LABN)); X.set({ t: Math.min(t, LAB.zoom) }); });
+    },
+    mon: function (P) { return mon3(run(labO(P, LAB)), P.t); },
+    nextLabel: function () { return 'Five questions'; }, onNext: function (s, X) { X.open('g_quiz'); },
+    qcSet: function (i, X) {
+      var c = LABQC[i], k; labReset(); for (k in c[0]) LAB[k] = c[0][k];
+      X.set(copyOf(LABN)); X.set(c[1]);
+      if (c[2]) { var keep = { agent: LAB.agent, age: LAB.age }; LAB.agent = c[2].agent; LAB.age = c[2].age; LAB.hold = labSnap(copyOf(LABN)); LAB.agent = keep.agent; LAB.age = keep.age; }
+      return 0;
+    }
+  });
+  APP.ovr('g_lab', { layout: function (W, H, S) { S.G = { W: W, H: H }; }, draw: function (P, M, E) { HIT = []; labPic(P, E, E.S.G.W, E.S.G.H, E.S); if (cv0.classList.contains('gdrag') !== (HIT.length > 0)) cv0.classList.toggle('gdrag', HIT.length > 0); } });
+
+  /* ---------- the chart answers to a finger: slide along it to read any moment ---------- */
+  var cv = document.getElementById('cv'), drag = false;
+  function scrub(ev) {
+    if (!HIT.length || !XX) return false;
+    var r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, h = null, i;
+    for (i = 0; i < HIT.length; i++) if (x >= HIT[i].x0 - 24 && x <= HIT[i].x1 + 24 && y >= HIT[i].y0 - 6 && y <= HIT[i].y1 + 6) { h = HIT[i]; break; }
+    if (!h) { if (!drag) return false; h = HIT[0]; }
+    XX.set({ t: clamp((x - h.x0) / (h.x1 - h.x0), 0, 1) * h.xmax });
+    return true;
+  }
+  function chapterOn() { var st = APP.state(); return /^g_/.test(st.id || ''); }
+  cv.addEventListener('pointerdown', function (ev) { if (!chapterOn()) return; if (scrub(ev)) { drag = true; try { cv.setPointerCapture(ev.pointerId); } catch (e) {} ev.preventDefault(); } });
+  cv.addEventListener('pointermove', function (ev) { if (drag) { scrub(ev); ev.preventDefault(); } });
+  function endDrag(ev) { if (drag) { drag = false; try { cv.releasePointerCapture(ev.pointerId); } catch (e) {} } }
+  cv.addEventListener('pointerup', endDrag); cv.addEventListener('pointercancel', endDrag);
+
+  /* ---------- a link can open the chapter directly (the lecture's last scene leads on to it by itself, now that it is no longer the last) ---------- */
+  var boot0 = window.SCENES_BOOT;
+  window.SCENES_BOOT = function () {
+    boot0();
+    if (/^#gases\b/.test(location.hash) && !QC) { var i; for (i = 0; i < SC.length; i++) if (SC[i].id === 'g_open') { APP.enter(i, 0); break; } }
+  };
+  window.GASCH = { B: B, hit: function () { return HIT; }, run: run, lab: LAB };
 })();
 </script>
 <script>if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('400 16px Bric'), document.fonts.load('700 16px Bric')]).then(SCENES_BOOT, SCENES_BOOT); else SCENES_BOOT();</script>
